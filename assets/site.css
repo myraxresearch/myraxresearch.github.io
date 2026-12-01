@@ -314,3 +314,9 @@ a.fs-card:hover{border-color:var(--leaf);transform:translateY(-2px)}
 .fs-itext small{display:block;font-size:12.5px;color:var(--muted);margin-top:3px}
 .fs-split+.fs-next{margin:44px 0 0;max-width:none}
 @media(max-width:900px){.fs-split{grid-template-columns:minmax(0,1fr);gap:28px}}
+/* nút chọn ngôn ngữ */
+.mx-lang{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:3px;background:#fff;margin-right:2px}
+.mx-lang a{font-size:12px;font-weight:800;letter-spacing:.04em;color:var(--muted);padding:5px 9px;border-radius:999px;text-decoration:none;line-height:1}
+.mx-lang a.on{background:var(--forest);color:#fff}
+.mx-lang a:not(.on):hover{color:var(--forest);background:var(--mist)}
+@media(max-width:440px){.mx-logo-text{display:none}.mx-lang a{padding:5px 8px}}

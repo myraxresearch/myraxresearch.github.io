@@ -47,7 +47,7 @@
       return words.every(function (w) { return hay.indexOf(w) > -1; });
     }).slice(0, 12);
     sel = 0;
-    if (!current.length) { list.innerHTML = '<div class="mx-empty">Không tìm thấy kết quả cho “' + esc(input.value) + '”</div>'; return; }
+    if (!current.length) { list.innerHTML = '<div class="mx-empty">' + (document.documentElement.lang === 'en' ? 'No results for “' : 'Không tìm thấy kết quả cho “') + esc(input.value) + '”</div>'; return; }
     list.innerHTML = current.map(function (p, i) {
       return '<a class="mx-result' + (i === 0 ? ' sel' : '') + '" href="' + root + p.u + '"><b>' + esc(p.t) + '</b><small>' + esc(p.g) + '</small></a>';
     }).join('');
