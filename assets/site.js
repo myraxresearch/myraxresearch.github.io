@@ -30,6 +30,7 @@
 
   /* Search */
   var pages = window.MX_PAGES || [];
+  var root = body.getAttribute('data-root') || '';
   var overlay = document.getElementById('mx-search');
   var input = overlay && overlay.querySelector('input');
   var list = overlay && overlay.querySelector('.mx-results');
@@ -48,7 +49,7 @@
     sel = 0;
     if (!current.length) { list.innerHTML = '<div class="mx-empty">Không tìm thấy kết quả cho “' + esc(input.value) + '”</div>'; return; }
     list.innerHTML = current.map(function (p, i) {
-      return '<a class="mx-result' + (i === 0 ? ' sel' : '') + '" href="' + p.u + '"><b>' + esc(p.t) + '</b><small>' + esc(p.g) + '</small></a>';
+      return '<a class="mx-result' + (i === 0 ? ' sel' : '') + '" href="' + root + p.u + '"><b>' + esc(p.t) + '</b><small>' + esc(p.g) + '</small></a>';
     }).join('');
   }
   function openSearch() { overlay.classList.add('open'); input.value = ''; render(); setTimeout(function () { input.focus(); }, 20); }
@@ -65,7 +66,7 @@
         items[sel].classList.remove('sel');
         sel = (sel + (e.key === 'ArrowDown' ? 1 : items.length - 1)) % items.length;
         items[sel].classList.add('sel'); items[sel].scrollIntoView({ block: 'nearest' });
-      } else if (e.key === 'Enter' && current[sel]) { location.href = current[sel].u; }
+      } else if (e.key === 'Enter' && current[sel]) { location.href = root + current[sel].u; }
     });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') { closeSearch(); closeAll(); }
@@ -90,5 +91,25 @@
     tabs.forEach(function (t) { t.addEventListener('click', function () { show(t.dataset.tab, true); }); });
     show((location.hash || '').slice(1) || tabs[0].dataset.tab, false);
     window.addEventListener('hashchange', function () { show(location.hash.slice(1), false); });
+  }
+
+  /* Article table of contents: highlight the section being read */
+  var tocLinks = document.querySelectorAll('.art-toc a[href^="#"]');
+  if (tocLinks.length && 'IntersectionObserver' in window) {
+    var map = {};
+    tocLinks.forEach(function (a) { map[decodeURIComponent(a.getAttribute('href').slice(1))] = a; });
+    var heads = Object.keys(map).map(function (id) { return document.getElementById(id); }).filter(Boolean);
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          tocLinks.forEach(function (a) { a.classList.remove('on'); });
+          var a = map[en.target.id]; if (a) a.classList.add('on');
+        }
+      });
+    }, { rootMargin: '-90px 0px -70% 0px' });
+    heads.forEach(function (h) { io.observe(h); });
+    if (window.matchMedia('(max-width: 980px)').matches) {
+      var det = document.querySelector('.art-toc details'); if (det) det.removeAttribute('open');
+    }
   }
 })();
