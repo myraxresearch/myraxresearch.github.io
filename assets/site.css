@@ -320,3 +320,17 @@ a.fs-card:hover{border-color:var(--leaf);transform:translateY(-2px)}
 .mx-lang a.on{background:var(--forest);color:#fff}
 .mx-lang a:not(.on):hover{color:var(--forest);background:var(--mist)}
 @media(max-width:440px){.mx-logo-text{display:none}.mx-lang a{padding:5px 8px}}
+/* trang chính có bài con: danh sách bài con */
+.sub-head{margin-top:36px}
+.article .sub-note{color:var(--muted);font-size:14px;margin:-4px 0 14px}
+.sub-list{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:10px}
+.sub-list .sub-grp{font-size:12px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;color:var(--leaf);margin:14px 0 2px}
+.sub-row{display:grid;grid-template-columns:34px 150px minmax(0,1fr) 24px;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 16px 10px 12px;color:inherit;text-decoration:none!important;transition:border-color .15s,transform .15s}
+.sub-row:hover{border-color:var(--leaf);transform:translateY(-1px)}
+.sub-num{width:32px;height:32px;border-radius:50%;background:var(--forest);color:var(--lime);font-weight:850;font-size:13px;display:flex;align-items:center;justify-content:center}
+.sub-row img{width:150px;height:auto;border-radius:8px;border:1px solid var(--line);margin:0!important}
+.sub-txt b{display:block;color:var(--forest);font-size:16px;line-height:1.35}
+.sub-txt small{display:block;color:var(--muted);font-size:12.5px;margin-top:3px}
+.sub-go{color:var(--green);font-weight:800}
+@media(max-width:640px){.sub-row{grid-template-columns:30px minmax(0,1fr) 18px}.sub-row img{display:none}}
+.article ol.sub-list{padding-left:0;margin-left:0}.article ol.sub-list li{margin:0;padding:0}.article ol.sub-list li::before{content:none}
