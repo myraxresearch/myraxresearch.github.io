@@ -1,4 +1,4 @@
-/* Myrax Research – menu, search, tabs */
+/* Myrax – menu, search, tabs */
 (function () {
   var body = document.body;
 
