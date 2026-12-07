@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Các loại lệnh | Myrax</title>
+<meta name="description" content="Các loại lệnh. Phần 00 · Bắt đầu · Bài 5.3 · Types of stock orders. Myrax.">
+<link rel="canonical" href="https://myrax.on.vn/getting-started/mua-ban-co-phieu/5-3-cac-loai-lenh.html">
+<link rel="alternate" hreflang="vi" href="../../getting-started/mua-ban-co-phieu/5-3-cac-loai-lenh.html">
+<link rel="alternate" hreflang="en" href="../../en/getting-started/mua-ban-co-phieu/5-3-cac-loai-lenh.html">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('.article'),{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+</head><body data-root="../../">
+<header class="mx-header"><div class="wrap mx-bar">
+<a class="mx-logo" href="../../index.html" aria-label="Myrax – Trang chủ"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#0B2B26"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#1F6B52"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#0B2B26"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<nav class="mx-nav" aria-label="Menu chính"><ul>
+<li><a class="mx-link" href="../../approach.html">Cách tiếp cận</a></li><li class="mx-dd"><button class="mx-link active" aria-expanded="false" aria-haspopup="true">Kiến thức <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><div class="mx-menu"><div class="mx-menu-head"><span>Kiến thức</span><a href="../../resources.html">Tất cả →</a></div><a class="mx-item stack" href="../../resources-getting-started.html"><span>Thị trường chứng khoán Việt Nam</span><small>Cách thị trường chứng khoán Việt Nam vận hành, cho người mới bắt đầu.</small></a><a class="mx-item stack" href="../../resources-financial-statements.html"><span>Báo cáo tài chính</span><small>Đọc hiểu và phân tích báo cáo tài chính, từ nền tảng đến tỷ số.</small></a><a class="mx-item stack" href="../../resources-valuation.html"><span>Định giá đầu tư</span><small>Các phương pháp định giá và phân tích đầu tư.</small></a><a class="mx-item stack" href="../../resources-gold.html"><span>Vàng</span><small>Thị trường vàng vận hành ra sao và điều gì tác động đến giá vàng.</small></a></div></li><li><a class="mx-link" href="../../demo.html">Demo</a></li><li><a class="mx-link" href="../../ebooks.html">Tài liệu</a></li><li><a class="mx-link" href="../../tools.html">Excel/Sheets</a></li><li><a class="mx-link" href="../../prompts.html">Prompt AI</a></li><li><a class="mx-link" href="../../about.html">Về chúng tôi</a></li>
+</ul></nav>
+<div class="mx-actions">
+<div class="mx-lang" role="group" aria-label="Ngôn ngữ"><a href="../../getting-started/mua-ban-co-phieu/5-3-cac-loai-lenh.html" lang="vi" class="on" title="Tiếng Việt">VI</a><a href="../../en/getting-started/mua-ban-co-phieu/5-3-cac-loai-lenh.html" lang="en" class="" title="English">EN</a></div>
+<button class="mx-icon-btn" data-search aria-label="Tìm kiếm (phím /)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+<a class="mx-btn mx-btn-ghost" href="../../login.html" aria-label="Đăng nhập"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Đăng nhập</span></a>
+<button class="mx-icon-btn mx-burger" aria-label="Mở menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></div></header>
+<div class="mx-search" id="mx-search" role="dialog" aria-label="Tìm kiếm"><div class="mx-search-box">
+<div class="mx-search-input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Tìm bài viết, chỉ số, tài liệu…" aria-label="Từ khóa"><kbd>Esc</kbd></div>
+<div class="mx-results"></div></div></div>
+<main><section class="pg-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Trang chủ</a><span class="sep">/</span><a href="../../resources.html">Kiến thức</a><span class="sep">/</span><a href="../../resources-getting-started.html">Thị trường chứng khoán Việt Nam</a><span class="sep">/</span><a href="../../getting-started/mua-ban-co-phieu.html">Mua và bán cổ phiếu</a><span class="sep">/</span><span>Các loại lệnh</span></nav><p class="eyebrow">Phần 00 · Bắt đầu · Bài 5.3 · Types of stock orders</p><h1>Các loại lệnh</h1></div></section><section class="pg-section"><div class="wrap art-layout"><aside class="art-toc"><details open><summary>Mục lục</summary><ol><li><a href="#5-3-1-lenh-gioi-han-lo-limit-order"><b>1</b><span>5.3.1. Lệnh giới hạn – LO (Limit Order)</span></a></li><li><a href="#5-3-2-lenh-giao-dich-tai-gia-mo-cua-ato-at-the-opening"><b>2</b><span>5.3.2. Lệnh giao dịch tại giá mở cửa – ATO (At The Opening)</span></a></li><li><a href="#5-3-3-lenh-giao-dich-tai-gia-dong-cua-atc-at-the-closing"><b>3</b><span>5.3.3. Lệnh giao dịch tại giá đóng cửa – ATC (At The Closing)</span></a></li><li><a href="#5-3-4-lenh-thi-truong-market-order-truoc-day-la-mp-tren-hose"><b>4</b><span>5.3.4. Lệnh thị trường – Market Order (trước đây là MP trên HOSE)</span></a></li><li><a href="#5-3-5-lenh-thi-truong-gioi-han-mtl-market-to-limit"><b>5</b><span>5.3.5. Lệnh thị trường giới hạn – MTL (Market To Limit)</span></a></li><li><a href="#5-3-6-cac-lenh-thi-truong-nang-cao-mok-va-mak"><b>6</b><span>5.3.6. Các lệnh thị trường nâng cao – MOK và MAK</span></a></li><li><a href="#5-3-7-giao-dich-sau-gio-tren-hnx-truoc-day-la-lenh-plo"><b>7</b><span>5.3.7. Giao dịch sau giờ trên HNX (trước đây là lệnh PLO)</span></a></li></ol></details><details open class="sib"><summary>Cùng bài</summary><ol><li><a class="" href="../../getting-started/mua-ban-co-phieu/5-1-lenh-giao-dich.html"><b>1</b><span>Lệnh giao dịch</span></a></li><li><a class="" href="../../getting-started/mua-ban-co-phieu/5-2-nguyen-tac-khop-lenh.html"><b>2</b><span>Nguyên tắc khớp lệnh</span></a></li><li><a class="cur" href="../../getting-started/mua-ban-co-phieu/5-3-cac-loai-lenh.html"><b>3</b><span>Các loại lệnh</span></a></li><li><a class="" href="../../getting-started/mua-ban-co-phieu/5-4-cac-phien-giao-dich-va-gio-mo-cua.html"><b>4</b><span>Các phiên giao dịch và giờ mở cửa</span></a></li><li><a class="" href="../../getting-started/mua-ban-co-phieu/5-5-nhung-ly-do-khien-lenh-khong-duoc.html"><b>5</b><span>Những lý do khiến lệnh không được khớp</span></a></li></ol></details></aside><article class="article" lang="vi"><p class="art-solo back"><a href="../../getting-started/mua-ban-co-phieu.html"><span>←</span> Về bài chính: Mua và bán cổ phiếu</a></p><figure><img alt="" height="679" loading="lazy" src="../../assets/articles/5-3-cac-loai-lenh/hinh-01.png" width="1490"/></figure>
+<h2 id="5-3-1-lenh-gioi-han-lo-limit-order">5.3.1. Lệnh giới hạn – LO (Limit Order)</h2>
+<p>LO là lệnh mua hoặc bán cổ phiếu tại một mức giá xác định hoặc tốt hơn. Khi đặt lệnh LO, nhà đầu tư phải nhập:</p>
+<ul>
+<li><p>Mã cổ phiếu.</p></li>
+<li><p>Khối lượng muốn mua hoặc bán.</p></li>
+<li><p>Mức giá mong muốn.</p></li>
+</ul>
+<p><strong>Đối với lệnh mua LO:</strong> nhà đầu tư xác định mức giá cao nhất mà mình chấp nhận trả. <strong>Ví dụ:</strong> Nhà đầu tư muốn mua 1,000 cổ phiếu FPT với giá tối đa 100,000 VND/cổ phiếu. Nhà đầu tư đặt lệnh:</p>
+<ul>
+<li><p>Buy.</p></li>
+<li><p>Quantity: 1,000.</p></li>
+<li><p>Price: 100,000 VND.</p></li>
+<li><p>Order Type: LO.</p></li>
+</ul>
+<p>Lệnh có thể được khớp tại mức giá 100,000 VND hoặc thấp hơn, nếu có lệnh bán đối ứng phù hợp.</p>
+<p><strong>Đối với lệnh bán LO:</strong> nhà đầu tư xác định mức giá thấp nhất mà mình chấp nhận bán. <strong>Ví dụ:</strong> Nhà đầu tư muốn bán 500 cổ phiếu FPT với giá tối thiểu 105,000 VND/cổ phiếu. Lệnh chỉ có thể được khớp ở mức 105,000 VND hoặc cao hơn.</p>
+<p><strong>Ưu điểm của LO:</strong></p>
+<ul>
+<li><p>Kiểm soát được mức giá mua và bán.</p></li>
+<li><p>Hạn chế nguy cơ mua hoặc bán ở mức giá không mong muốn.</p></li>
+<li><p>Có thể chủ động lựa chọn mức giá phù hợp với chiến lược đầu tư.</p></li>
+</ul>
+<p><strong>Hạn chế của LO:</strong></p>
+<ul>
+<li><p>Lệnh có thể không được khớp nếu không xuất hiện lệnh đối ứng phù hợp.</p></li>
+<li><p>Có thể chỉ được khớp một phần.</p></li>
+<li><p>Nếu đặt giá quá xa giá thị trường, lệnh có thể phải chờ lâu.</p></li>
+</ul>
+<p><strong>Ví dụ thực tế:</strong> Giả sử cổ phiếu XYZ đang có giá mua tốt nhất là 49,500 VND và giá bán tốt nhất là 50,000 VND. Nhà đầu tư A đặt mua 1,000 cổ phiếu với giá 49,000 VND. Lệnh này chưa thể khớp vì giá mua 49,000 VND thấp hơn giá bán thấp nhất 50,000 VND. Lệnh sẽ nằm chờ trong sổ lệnh mua. Nếu nhà đầu tư muốn mua ngay, có thể đặt giá mua bằng hoặc cao hơn giá bán đang chờ, nhưng cần cân nhắc mức giá và khối lượng đối ứng.</p>
+<h2 id="5-3-2-lenh-giao-dich-tai-gia-mo-cua-ato-at-the-opening">5.3.2. Lệnh giao dịch tại giá mở cửa – ATO (At The Opening)</h2>
+<p>ATO là lệnh mua hoặc bán được sử dụng trong phiên khớp lệnh định kỳ xác định giá mở cửa. <strong>Chỉ có trên HOSE</strong> (9:00–9:15). Đặc điểm:</p>
+<ul>
+<li><p>Không nhập mức giá cụ thể.</p></li>
+<li><p>Được thực hiện tại mức giá mở cửa được hệ thống xác định.</p></li>
+<li><p>Chỉ sử dụng trong phiên giao dịch mở cửa theo quy định của sàn.</p></li>
+<li><p>Phần lệnh không được khớp hết sẽ bị hủy khi kết thúc phiên ATO.</p></li>
+</ul>
+<p><strong>Ví dụ:</strong> Nhà đầu tư muốn mua 1,000 cổ phiếu XYZ ngay trong phiên xác định giá mở cửa. Thay vì nhập một mức giá cụ thể, nhà đầu tư đặt ATO với khối lượng 1,000 cổ phiếu. Hệ thống tổng hợp các lệnh mua và bán trong phiên, xác định mức giá mở cửa theo nguyên tắc khớp lệnh định kỳ và thực hiện giao dịch.</p>
+<p>Nhà đầu tư có thể sử dụng ATO khi muốn tham gia quá trình xác định giá mở cửa, thay vì chỉ đặt mua hoặc bán ở một mức giá cụ thể. Tuy nhiên, ATO không cho phép nhà đầu tư chủ động kiểm soát chính xác mức giá thực hiện. Vì vậy, người mới cần thận trọng khi sử dụng.</p>
+<div class="bx bx-note"><div class="bx-title">⚠️ Một điểm quan trọng</div><p>ATO/ATC được ưu tiên trước LO khi so khớp, <strong>trừ</strong> lệnh LO mua giá trần hoặc LO bán giá sàn đã nhập vào hệ thống trước – các lệnh này vẫn được ưu tiên trước ATO/ATC (theo hệ thống KRX).</p></div>
+<h2 id="5-3-3-lenh-giao-dich-tai-gia-dong-cua-atc-at-the-closing">5.3.3. Lệnh giao dịch tại giá đóng cửa – ATC (At The Closing)</h2>
+<p>ATC là lệnh mua hoặc bán được sử dụng trong phiên khớp lệnh định kỳ xác định giá đóng cửa. Đặc điểm:</p>
+<ul>
+<li><p>Không nhập mức giá cụ thể.</p></li>
+<li><p>Được thực hiện tại mức giá đóng cửa do hệ thống xác định.</p></li>
+<li><p>Sử dụng trong phiên ATC (14:30–14:45) trên HOSE và HNX; UPCoM không có phiên ATC.</p></li>
+<li><p>Phần lệnh không được khớp hết sẽ bị hủy khi kết thúc phiên.</p></li>
+</ul>
+<p><strong>Ví dụ:</strong> Nhà đầu tư muốn mua 500 cổ phiếu ABC tại giá đóng cửa của ngày giao dịch. Nhà đầu tư đặt lệnh ATC với khối lượng 500 cổ phiếu. Hệ thống sẽ xác định giá đóng cửa dựa trên các lệnh trong phiên ATC. Lưu ý rằng ATC không đồng nghĩa với việc nhà đầu tư chắc chắn mua được hoặc bán được ở giá đóng cửa. Kết quả phụ thuộc vào tổng hợp cung cầu trong phiên.</p>
+<h2 id="5-3-4-lenh-thi-truong-market-order-truoc-day-la-mp-tren-hose">5.3.4. Lệnh thị trường – Market Order (trước đây là MP trên HOSE)</h2>
+<p>Lệnh thị trường là loại lệnh ưu tiên thực hiện giao dịch ngay theo mức giá đối ứng tốt nhất đang có trên thị trường, thay vì chờ một mức giá do nhà đầu tư chỉ định.</p>
+<p><strong>Ví dụ:</strong> Sổ lệnh cổ phiếu XYZ đang có:</p>
+<ul>
+<li><p>Giá bán thấp nhất: 50,000 VND.</p></li>
+<li><p>Khối lượng bán tại giá này: 500 cổ phiếu.</p></li>
+<li><p>Giá bán tiếp theo: 50,100 VND.</p></li>
+<li><p>Khối lượng bán tại giá này: 700 cổ phiếu.</p></li>
+</ul>
+<p>Nhà đầu tư muốn mua 800 cổ phiếu bằng lệnh thị trường. Nếu hệ thống cho phép lệnh đó và không có thay đổi trong sổ lệnh, giao dịch có thể diễn ra như sau:</p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 47%"/>
+<col style="width: 52%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Giá khớp</strong></th>
+<th><strong>Khối lượng</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>50,000</td>
+<td>500</td>
+</tr>
+<tr class="even">
+<td>50,100</td>
+<td>300</td>
+</tr>
+<tr class="odd">
+<td>Tổng cộng</td>
+<td>800</td>
+</tr>
+</tbody>
+</table></div>
+<div class="bx bx-formula"><p><span class="math display">\[\text{Giá bình quân} = \frac{\sum\left( \text{Giá khớp}_{i} \times \text{KL}_{i} \right)}{\sum\text{KL}_{i}} = \frac{500 \times 50,000 + 300 \times 50,100}{800} = 50,037.5\]</span></p></div>
+<p>Giá mua bình quân là <strong>50,037.5 VND</strong>. Như vậy, nhà đầu tư không mua toàn bộ 800 cổ phiếu ở mức 50,000 VND. Một phần được khớp ở mức giá cao hơn. Đây là lý do lệnh thị trường có thể gây ra hiện tượng slippage (trượt giá), đặc biệt khi khối lượng giao dịch lớn hoặc cổ phiếu có thanh khoản thấp.</p>
+<div class="bx bx-note"><div class="bx-title">📢 Ký hiệu lệnh hiện hành</div><p>Từ khi vận hành hệ thống giao dịch <strong>KRX (5/5/2025)</strong>, lệnh <strong>MP</strong> trên HOSE được thay bằng lệnh <strong>MTL</strong>. Hiện nay lệnh thị trường gồm: <strong>MTL</strong> (HOSE, HNX), <strong>MOK</strong> và <strong>MAK</strong> (HNX). UPCoM chỉ có lệnh LO. Tài liệu cũ có thể vẫn dùng tên MP.</p></div>
+<h2 id="5-3-5-lenh-thi-truong-gioi-han-mtl-market-to-limit">5.3.5. Lệnh thị trường giới hạn – MTL (Market To Limit)</h2>
+<p>MTL là lệnh thị trường được thực hiện theo giá đối ứng tốt nhất hiện có, chỉ dùng trong <strong>phiên khớp lệnh liên tục</strong>. Nếu không khớp hết, phần còn lại được chuyển thành lệnh LO với giá:</p>
+<ul>
+<li><p><strong>Lệnh mua:</strong> giá khớp cuối cùng <strong>+ 1 bước giá</strong>.</p></li>
+<li><p><strong>Lệnh bán:</strong> giá khớp cuối cùng <strong>− 1 bước giá</strong>.</p></li>
+</ul>
+<p>(Nếu vượt trần/sàn thì lấy bằng giá trần/sàn.)</p>
+<p><strong>Ví dụ:</strong> Nhà đầu tư đặt mua 1,000 cổ phiếu XYZ (HOSE) bằng MTL. Sổ lệnh bán hiện có:</p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 41%"/>
+<col style="width: 58%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Giá bán</strong></th>
+<th><strong>Khối lượng</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>50,000</td>
+<td>400</td>
+</tr>
+<tr class="even">
+<td>50,100</td>
+<td>300</td>
+</tr>
+</tbody>
+</table></div>
+<p>Lệnh MTL có thể khớp:</p>
+<ul>
+<li><p>400 cổ phiếu ở 50,000 VND.</p></li>
+<li><p>300 cổ phiếu ở 50,100 VND.</p></li>
+</ul>
+<p>Còn lại 300 cổ phiếu chưa được khớp. Phần này chuyển thành <strong>LO mua giá 50,200 VND</strong> (= giá khớp cuối 50,100 + 1 bước giá 100) và tiếp tục chờ khớp.</p>
+<h2 id="5-3-6-cac-lenh-thi-truong-nang-cao-mok-va-mak">5.3.6. Các lệnh thị trường nâng cao – MOK và MAK</h2>
+<p>Hai loại lệnh này <strong>chỉ áp dụng trên HNX</strong> (trong phiên khớp lệnh liên tục) và thường được sử dụng bởi nhà đầu tư đã hiểu rõ cơ chế khớp lệnh. Trên một số ứng dụng, chúng được hiển thị là <strong>FOK/FAK</strong>.</p>
+<p><strong>MOK – Match Or Kill:</strong> Lệnh phải được khớp toàn bộ ngay khi nhập vào hệ thống. Nếu không thể khớp hết, toàn bộ lệnh bị hủy.</p>
+<p><strong>Ví dụ:</strong> Nhà đầu tư đặt mua 1,000 cổ phiếu nhưng chỉ có 700 cổ phiếu bán đối ứng. Lệnh MOK sẽ bị hủy toàn bộ thay vì chỉ mua 700 cổ phiếu.</p>
+<p><strong>MAK – Match And Kill:</strong> Lệnh được khớp ngay với khối lượng có thể thực hiện. Phần còn lại không khớp sẽ bị hủy.</p>
+<p><strong>Ví dụ:</strong> Nhà đầu tư đặt mua 1,000 cổ phiếu nhưng chỉ có 700 cổ phiếu bán đối ứng. Hệ thống khớp 700 cổ phiếu và hủy 300 cổ phiếu còn lại.</p>
+<h2 id="5-3-7-giao-dich-sau-gio-tren-hnx-truoc-day-la-lenh-plo">5.3.7. Giao dịch sau giờ trên HNX (trước đây là lệnh PLO)</h2>
+<p>PLO (Post Limit Order) là lệnh dùng trong phiên giao dịch sau giờ (14:45–15:00) trên HNX. Theo hệ thống KRX, PLO được thay bằng <strong>lệnh LO không nhập giá</strong> – khớp tại giá đóng cửa; một số công ty chứng khoán vẫn hiển thị tên PLO. Đặc điểm:</p>
+<ul>
+<li><p>Giá giao dịch là giá đóng cửa của ngày giao dịch.</p></li>
+<li><p>Lệnh được khớp khi có lệnh đối ứng phù hợp.</p></li>
+<li><p>Không nhập một mức giá riêng.</p></li>
+<li><p>Phần chưa khớp sẽ tự động bị hủy khi kết thúc phiên sau giờ.</p></li>
+</ul>
+<p><strong>Ví dụ:</strong> Cổ phiếu XYZ (HNX) đóng cửa ở mức 50,000 VND. Trong phiên giao dịch sau giờ, nhà đầu tư đặt PLO mua 1,000 cổ phiếu. Nếu có lệnh bán PLO đối ứng, giao dịch có thể được thực hiện tại giá đóng cửa 50,000 VND. PLO giúp nhà đầu tư giao dịch theo mức giá đóng cửa sau khi phiên giao dịch chính kết thúc. Tuy nhiên, đây không phải là một phiên giao dịch liên tục như buổi sáng và buổi chiều.</p>
+<div class="bx bx-source"><p>Nguồn tham khảo: Quy chế giao dịch VNX (Quyết định 22/QĐ-HĐTV ngày 16/3/2026); Thông tư 139/2025/TT-BTC; tài liệu hệ thống KRX của SSI, DNSE, Vietcap, KIS VN, KBSV, ACBS (loại lệnh, phiên, sửa lệnh, ưu tiên ATO/ATC, lô lẻ); CFA Institute – <em>Market Organization and Structure</em> (order types, execution &amp; validity instructions, call vs continuous markets) (truy cập 30/11/2026).</p></div><nav class="art-nav" aria-label="Bài khác"><a class="prev" href="../../getting-started/mua-ban-co-phieu/5-2-nguyen-tac-khop-lenh.html"><small>← Bài trước</small><b>Nguyên tắc khớp lệnh</b></a><a class="next" href="../../getting-started/mua-ban-co-phieu/5-4-cac-phien-giao-dich-va-gio-mo-cua.html"><small>Bài tiếp →</small><b>Các phiên giao dịch và giờ mở cửa</b></a></nav></article></div></section></main>
+<footer class="mx-footer"><div class="wrap">
+<div class="mx-foot-grid">
+<div><a class="mx-logo" href="../../index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#DCEFE4"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#B9D98C"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#DCEFE4"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<p class="mx-foot-about">Kiến thức, tài liệu học tập và công cụ thực hành về tài chính, đầu tư và quản lý tài chính cá nhân.</p></div>
+<div><h4>Khám phá</h4><ul><li><a href="../../approach.html">Cách tiếp cận</a></li><li><a href="../../resources.html">Kiến thức</a></li><li><a href="../../demo.html">Demo</a></li><li><a href="../../ebooks.html">Tài liệu</a></li><li><a href="../../tools.html">Excel/Sheets</a></li><li><a href="../../prompts.html">Prompt AI</a></li><li><a href="../../about.html">Về chúng tôi</a></li></ul></div>
+<div><h4>Kiến thức</h4><ul><li><a href="../../resources-getting-started.html">Thị trường chứng khoán Việt Nam</a></li><li><a href="../../resources-financial-statements.html">Báo cáo tài chính</a></li><li><a href="../../resources-valuation.html">Định giá đầu tư</a></li><li><a href="../../resources-gold.html">Vàng</a></li></ul></div>
+<div><h4>&nbsp;</h4><ul><li><a href="../../login.html">Đăng nhập</a></li></ul></div>
+</div>
+<div class="mx-foot-bottom"><span class="mx-disclaimer">Nội dung trên Myrax chỉ phục vụ mục đích học tập và nghiên cứu, không phải tư vấn đầu tư hay khuyến nghị mua, bán, nắm giữ bất kỳ tài sản nào.</span><span>© 2026 Myrax · myrax.on.vn</span></div>
+</div></footer>
+<script src="../../assets/search-index.js"></script><script src="../../assets/site.js"></script>
+</body></html>

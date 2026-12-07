@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thông tin báo giá cổ phiếu | Myrax</title>
+<meta name="description" content="Thông tin báo giá cổ phiếu. Phần 00 · Bắt đầu · Bài 4.1 · Stock quote. Myrax.">
+<link rel="canonical" href="https://myrax.on.vn/getting-started/bang-dien-tu/4-1-thong-tin-bao-gia-co-phieu.html">
+<link rel="alternate" hreflang="vi" href="../../getting-started/bang-dien-tu/4-1-thong-tin-bao-gia-co-phieu.html">
+<link rel="alternate" hreflang="en" href="../../en/getting-started/bang-dien-tu/4-1-thong-tin-bao-gia-co-phieu.html">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('.article'),{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+</head><body data-root="../../">
+<header class="mx-header"><div class="wrap mx-bar">
+<a class="mx-logo" href="../../index.html" aria-label="Myrax – Trang chủ"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#0B2B26"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#1F6B52"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#0B2B26"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<nav class="mx-nav" aria-label="Menu chính"><ul>
+<li><a class="mx-link" href="../../approach.html">Cách tiếp cận</a></li><li class="mx-dd"><button class="mx-link active" aria-expanded="false" aria-haspopup="true">Kiến thức <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><div class="mx-menu"><div class="mx-menu-head"><span>Kiến thức</span><a href="../../resources.html">Tất cả →</a></div><a class="mx-item stack" href="../../resources-getting-started.html"><span>Thị trường chứng khoán Việt Nam</span><small>Cách thị trường chứng khoán Việt Nam vận hành, cho người mới bắt đầu.</small></a><a class="mx-item stack" href="../../resources-financial-statements.html"><span>Báo cáo tài chính</span><small>Đọc hiểu và phân tích báo cáo tài chính, từ nền tảng đến tỷ số.</small></a><a class="mx-item stack" href="../../resources-valuation.html"><span>Định giá đầu tư</span><small>Các phương pháp định giá và phân tích đầu tư.</small></a><a class="mx-item stack" href="../../resources-gold.html"><span>Vàng</span><small>Thị trường vàng vận hành ra sao và điều gì tác động đến giá vàng.</small></a></div></li><li><a class="mx-link" href="../../demo.html">Demo</a></li><li><a class="mx-link" href="../../ebooks.html">Tài liệu</a></li><li><a class="mx-link" href="../../tools.html">Excel/Sheets</a></li><li><a class="mx-link" href="../../prompts.html">Prompt AI</a></li><li><a class="mx-link" href="../../about.html">Về chúng tôi</a></li>
+</ul></nav>
+<div class="mx-actions">
+<div class="mx-lang" role="group" aria-label="Ngôn ngữ"><a href="../../getting-started/bang-dien-tu/4-1-thong-tin-bao-gia-co-phieu.html" lang="vi" class="on" title="Tiếng Việt">VI</a><a href="../../en/getting-started/bang-dien-tu/4-1-thong-tin-bao-gia-co-phieu.html" lang="en" class="" title="English">EN</a></div>
+<button class="mx-icon-btn" data-search aria-label="Tìm kiếm (phím /)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+<a class="mx-btn mx-btn-ghost" href="../../login.html" aria-label="Đăng nhập"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Đăng nhập</span></a>
+<button class="mx-icon-btn mx-burger" aria-label="Mở menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></div></header>
+<div class="mx-search" id="mx-search" role="dialog" aria-label="Tìm kiếm"><div class="mx-search-box">
+<div class="mx-search-input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Tìm bài viết, chỉ số, tài liệu…" aria-label="Từ khóa"><kbd>Esc</kbd></div>
+<div class="mx-results"></div></div></div>
+<main><section class="pg-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Trang chủ</a><span class="sep">/</span><a href="../../resources.html">Kiến thức</a><span class="sep">/</span><a href="../../resources-getting-started.html">Thị trường chứng khoán Việt Nam</a><span class="sep">/</span><a href="../../getting-started/bang-dien-tu.html">Đọc thông tin trên bảng điện tử</a><span class="sep">/</span><span>Thông tin báo giá cổ phiếu</span></nav><p class="eyebrow">Phần 00 · Bắt đầu · Bài 4.1 · Stock quote</p><h1>Thông tin báo giá cổ phiếu</h1></div></section><section class="pg-section"><div class="wrap art-layout"><aside class="art-toc"><details open><summary>Mục lục</summary><ol><li><a href="#4-1-1-stock-quote-la-gi"><b>1</b><span>4.1.1. Stock Quote là gì?</span></a></li><li><a href="#4-1-2-gia-co-phieu-stock-price-va-gia-khop-lenh-gan-nhat-last-traded-price"><b>2</b><span>4.1.2. Giá cổ phiếu (Stock Price) và Giá khớp lệnh gần nhất (Last Traded Price)</span></a></li><li><a href="#4-1-3-gia-tham-chieu-reference-price"><b>3</b><span>4.1.3. Giá tham chiếu – Reference Price</span></a></li><li><a href="#4-1-4-gia-mo-cua-opening-price"><b>4</b><span>4.1.4. Giá mở cửa – Opening Price</span></a></li><li><a href="#4-1-5-gia-dong-cua-closing-price"><b>5</b><span>4.1.5. Giá đóng cửa – Closing Price</span></a></li><li><a href="#4-1-6-gia-cao-nhat-va-gia-thap-nhat-high-price-va-low-price"><b>6</b><span>4.1.6. Giá cao nhất và giá thấp nhất – High Price và Low Price</span></a></li><li><a href="#4-1-7-gia-tran-va-gia-san-ceiling-price-va-floor-price"><b>7</b><span>4.1.7. Giá trần và giá sàn – Ceiling Price và Floor Price</span></a></li><li><a href="#4-1-8-mau-sac-tren-bang-gia-chung-khoan-viet-nam"><b>8</b><span>4.1.8. Màu sắc trên bảng giá chứng khoán Việt Nam</span></a></li></ol></details><details open class="sib"><summary>Cùng bài</summary><ol><li><a class="cur" href="../../getting-started/bang-dien-tu/4-1-thong-tin-bao-gia-co-phieu.html"><b>1</b><span>Thông tin báo giá cổ phiếu</span></a></li><li><a class="" href="../../getting-started/bang-dien-tu/4-2-gia-dat-mua-va-gia-dat-ban.html"><b>2</b><span>Giá đặt mua và giá đặt bán</span></a></li><li><a class="" href="../../getting-started/bang-dien-tu/4-3-khoang-chenh-lech-gia-mua-ban.html"><b>3</b><span>Khoảng chênh lệch giá mua</span></a></li><li><a class="" href="../../getting-started/bang-dien-tu/4-4-khoi-luong-giao-dich-va-tinh-thanh.html"><b>4</b><span>Khối lượng giao dịch và tính thanh khoản</span></a></li><li><a class="" href="../../getting-started/bang-dien-tu/4-5-nhung-thong-tin-khac-tren-bang.html"><b>5</b><span>Những thông tin khác trên bảng điện</span></a></li><li><a class="" href="../../getting-started/bang-dien-tu/4-6-doc-va-hieu-so-lenh.html"><b>6</b><span>Đọc và hiểu sổ lệnh</span></a></li><li><a class="" href="../../getting-started/bang-dien-tu/4-7-nhung-sai-lam-thuong-gap-khi-doc.html"><b>7</b><span>Những sai lầm thường gặp khi đọc bảng điện</span></a></li></ol></details></aside><article class="article" lang="vi"><p class="art-solo back"><a href="../../getting-started/bang-dien-tu.html"><span>←</span> Về bài chính: Đọc thông tin trên bảng điện tử</a></p><figure><img alt="" height="679" loading="lazy" src="../../assets/articles/4-1-thong-tin-bao-gia-co-phieu/hinh-01.png" width="1490"/></figure>
+<h2 id="4-1-1-stock-quote-la-gi">4.1.1. Stock Quote là gì?</h2>
+<p>Stock Quote (Thông tin báo giá cổ phiếu) là tập hợp các thông tin thể hiện tình trạng giao dịch của một cổ phiếu tại một thời điểm nhất định. Thông tin này thường bao gồm giá giao dịch gần nhất, giá tham chiếu, giá mở cửa, giá cao nhất, giá thấp nhất, giá trần, giá sàn và khối lượng giao dịch. Khi mở bảng giá chứng khoán, mỗi mã cổ phiếu thường được hiển thị trên một dòng, với các cột thể hiện những thông tin nói trên. Ví dụ:</p>
+<figure><img alt="" height="653" loading="lazy" src="../../assets/articles/4-1-thong-tin-bao-gia-co-phieu/hinh-02.png" width="1742"/></figure>
+<p>Toàn bộ các ví dụ trong bài dùng chung cổ phiếu giả định <strong>ABC</strong> niêm yết trên HOSE, giá tham chiếu <strong>50,000 đồng</strong>.</p>
+<h2 id="4-1-2-gia-co-phieu-stock-price-va-gia-khop-lenh-gan-nhat-last-traded-price">4.1.2. Giá cổ phiếu (Stock Price) và Giá khớp lệnh gần nhất (Last Traded Price)</h2>
+<p>Stock Price (Giá cổ phiếu) là cách gọi chung về giá của một cổ phiếu. Tuy nhiên, khi theo dõi bảng giá, bạn cần xác định cụ thể đang nói đến loại giá nào, bởi một cổ phiếu có thể đồng thời có nhiều mức giá khác nhau:</p>
+<ul>
+<li><p>Giá giao dịch gần nhất.</p></li>
+<li><p>Giá đặt mua cao nhất.</p></li>
+<li><p>Giá đặt bán thấp nhất.</p></li>
+<li><p>Giá mở cửa.</p></li>
+<li><p>Giá cao nhất và thấp nhất trong phiên.</p></li>
+</ul>
+<p>Last Traded Price (Giá khớp lệnh gần nhất) là mức giá của giao dịch mua bán được khớp gần nhất tại thời điểm quan sát.</p>
+<p><strong>Ví dụ:</strong> Cổ phiếu ABC có giao dịch gần nhất ở mức 50,200 đồng. Điều này có nghĩa là giao dịch gần nhất đã được khớp tại mức giá 50,200 đồng/cổ phiếu. Tuy nhiên, không có nghĩa tất cả nhà đầu tư hiện đang muốn mua hoặc bán cổ phiếu ở mức giá đó. Tại cùng thời điểm, sổ lệnh có thể hiển thị:</p>
+<ul>
+<li><p>Best Bid: 50,100 đồng.</p></li>
+<li><p>Best Ask: 50,300 đồng.</p></li>
+<li><p>Last Traded Price: 50,200 đồng.</p></li>
+</ul>
+<p>Như vậy, giá khớp lệnh gần nhất có thể nằm giữa giá mua tốt nhất và giá bán tốt nhất.</p>
+<div class="bx bx-key"><p><strong>Cần nhớ:</strong> Last Traded Price là thông tin về giao dịch <strong>đã xảy ra</strong>; Bid và Ask là thông tin về các lệnh <strong>đang chờ</strong> thực hiện.</p></div>
+<h2 id="4-1-3-gia-tham-chieu-reference-price">4.1.3. Giá tham chiếu – Reference Price</h2>
+<p>Reference Price (Giá tham chiếu) là mức giá được sử dụng làm cơ sở để xác định mức tăng hoặc giảm của cổ phiếu trong phiên giao dịch hiện tại. Đối với cổ phiếu niêm yết trên HOSE và HNX, giá tham chiếu thông thường được xác định dựa trên giá đóng cửa của phiên giao dịch trước đó, có điều chỉnh trong những trường hợp có sự kiện doanh nghiệp hoặc quyền liên quan theo quy định.</p>
+<div class="bx bx-formula"><p><span class="math display">\[\text{Price Change} = \text{Last Price} - \text{Reference Price}\quad\quad\text{Price Change \%} = \frac{\text{Price Change}}{\text{Reference Price}} \times 100\%\]</span></p></div>
+<div class="bx bx-example"><p>Giá đóng cửa phiên trước 50,000 → giá tham chiếu hôm nay <strong>50,000</strong>; giá giao dịch hiện tại <strong>50,500</strong>.</p><p>Mức thay đổi = 50,500 − 50,000 = <strong>+500 đồng</strong></p><p>Tỷ lệ thay đổi = 500 / 50,000 × 100% = <strong>+1.0%</strong></p></div>
+<p>Trên UPCoM, giá tham chiếu được xác định theo cơ chế riêng: bình quân gia quyền của các giá giao dịch thực hiện theo phương thức khớp lệnh trong ngày giao dịch liền trước. Không nên mặc định cơ chế giá tham chiếu của UPCoM giống hoàn toàn HOSE và HNX.</p>
+<h2 id="4-1-4-gia-mo-cua-opening-price">4.1.4. Giá mở cửa – Opening Price</h2>
+<p>Opening Price (Giá mở cửa) là mức giá được xác định tại thời điểm bắt đầu phiên giao dịch của cổ phiếu trong ngày. Trên <strong>HOSE</strong>, giá mở cửa được xác định qua phiên khớp lệnh định kỳ mở cửa (ATO, 9:00–9:15). Trên <strong>HNX</strong> và <strong>UPCoM</strong> không có phiên ATO; giá mở cửa là giá khớp đầu tiên trong phiên khớp lệnh liên tục. Trong phiên khớp lệnh định kỳ, hệ thống tổng hợp các lệnh mua và bán để xác định <strong>một mức giá duy nhất</strong> khớp được khối lượng lớn nhất.</p>
+<p>Ví dụ:</p>
+<ul>
+<li><p>Giá tham chiếu: 50,000 đồng.</p></li>
+<li><p>Giá mở cửa: 50,300 đồng.</p></li>
+</ul>
+<p>Điều này cho thấy giá mở cửa cao hơn giá tham chiếu (50,300 − 50,000) / 50,000 = <strong>0.6%</strong>. Tuy nhiên, giá mở cửa cao hơn giá tham chiếu không có nghĩa cổ phiếu chắc chắn sẽ tăng trong cả ngày. Sau khi mở cửa, giá có thể tiếp tục tăng, giảm hoặc dao động quanh mức giá mở cửa.</p>
+<h2 id="4-1-5-gia-dong-cua-closing-price">4.1.5. Giá đóng cửa – Closing Price</h2>
+<p>Closing Price (Giá đóng cửa) là mức giá được xác định tại thời điểm kết thúc phiên giao dịch của cổ phiếu. Trên HOSE và HNX, giá đóng cửa thông thường được xác định thông qua phiên khớp lệnh định kỳ đóng cửa (ATC, 14:30–14:45); nếu không có giá khớp trong phiên ATC, giá đóng cửa là giá khớp cuối cùng trước đó. UPCoM không có phiên ATC. Giá đóng cửa có vai trò quan trọng vì được sử dụng trong nhiều hoạt động:</p>
+<ul>
+<li><p>Đánh giá hiệu suất cổ phiếu trong ngày.</p></li>
+<li><p>Tính toán biến động giá qua các phiên.</p></li>
+<li><p>Theo dõi giá trị danh mục đầu tư.</p></li>
+<li><p>Làm cơ sở xác định giá tham chiếu cho phiên kế tiếp, tùy quy định và các điều chỉnh liên quan.</p></li>
+</ul>
+<p><strong>Ví dụ:</strong> Một cổ phiếu có:</p>
+<ul>
+<li><p>Giá mở cửa: 50,300 đồng.</p></li>
+<li><p>Giá cao nhất: 50,800 đồng.</p></li>
+<li><p>Giá thấp nhất: 49,900 đồng.</p></li>
+<li><p>Giá đóng cửa: 50,500 đồng.</p></li>
+</ul>
+<p>Như vậy, dù giá cổ phiếu có lúc giảm xuống 49,900 đồng, cổ phiếu vẫn kết thúc phiên ở mức 50,500 đồng. Giá khớp lệnh gần nhất trong phiên và giá đóng cửa không phải lúc nào cũng giống nhau. Giá đóng cửa chỉ được xác định khi kết thúc phiên theo cơ chế áp dụng.</p>
+<h2 id="4-1-6-gia-cao-nhat-va-gia-thap-nhat-high-price-va-low-price">4.1.6. Giá cao nhất và giá thấp nhất – High Price và Low Price</h2>
+<p>High Price (Giá cao nhất) là mức giá cao nhất mà cổ phiếu đã được giao dịch trong phiên. Low Price (Giá thấp nhất) là mức giá thấp nhất mà cổ phiếu đã được giao dịch trong phiên.</p>
+<p><strong>Ví dụ:</strong> Trong phiên giao dịch:</p>
+<ul>
+<li><p>Giá mở cửa: 50,000 đồng.</p></li>
+<li><p>Giá cao nhất: 51,000 đồng.</p></li>
+<li><p>Giá thấp nhất: 49,500 đồng.</p></li>
+<li><p>Giá đóng cửa: 50,500 đồng.</p></li>
+</ul>
+<p>Điều này có nghĩa cổ phiếu đã có giao dịch ở các mức giá trong khoảng 49,500–51,000 đồng. High và Low giúp nhà đầu tư quan sát biên độ biến động trong ngày. Một cổ phiếu có khoảng cách giữa High và Low lớn có thể đang trải qua một phiên giao dịch biến động mạnh. Tuy nhiên, chỉ riêng khoảng cách này không đủ để kết luận cổ phiếu có xu hướng tăng hay giảm.</p>
+<h2 id="4-1-7-gia-tran-va-gia-san-ceiling-price-va-floor-price">4.1.7. Giá trần và giá sàn – Ceiling Price và Floor Price</h2>
+<p>Ceiling Price (Giá trần) là mức giá cao nhất mà cổ phiếu được phép giao dịch trong phiên. Floor Price (Giá sàn) là mức giá thấp nhất mà cổ phiếu được phép giao dịch trong phiên. Giá trần và giá sàn được xác định dựa trên giá tham chiếu và biên độ dao động giá áp dụng cho từng thị trường.</p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 42%"/>
+<col style="width: 27%"/>
+<col style="width: 30%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Sàn</strong></th>
+<th><strong>Biên độ thông thường</strong></th>
+<th><strong>Ngày giao dịch đầu tiên</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>HOSE</td>
+<td>±7%</td>
+<td>±20%</td>
+</tr>
+<tr class="even">
+<td>HNX (cổ phiếu niêm yết, đến 23/12/2026)</td>
+<td>±10%</td>
+<td>±30%</td>
+</tr>
+<tr class="odd">
+<td>UPCoM</td>
+<td>±15%</td>
+<td>±40%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Các mức trên là biên độ thông thường đối với cổ phiếu trong điều kiện giao dịch bình thường. Một số trường hợp đặc biệt, chẳng hạn ngày giao dịch đầu tiên hoặc các tình huống được quy định riêng, có thể áp dụng biên độ khác.</p>
+<div class="bx bx-formula"><p><span class="math display">\[\text{Giá trần} = \text{Giá tham chiếu} \times \left( 1 + \text{biên độ} \right)\quad\quad\text{Giá sàn} = \text{Giá tham chiếu} \times \left( 1 - \text{biên độ} \right)\]</span></p></div>
+<div class="bx bx-example"><p>ABC trên HOSE, giá tham chiếu 50,000, biên độ ±7%:</p><p>Giá trần = 50,000 × (1 + 7%) = <strong>53,500 đồng</strong></p><p>Giá sàn = 50,000 × (1 − 7%) = <strong>46,500 đồng</strong></p><p>(Nếu kết quả không tròn bước giá: giá trần được làm tròn <strong>xuống</strong>, giá sàn làm tròn <strong>lên</strong> về bước giá gần nhất.)</p></div>
+<p>Giá trần và giá sàn giúp giới hạn mức biến động giá trong một phiên, nhưng không đảm bảo nhà đầu tư có thể mua hoặc bán cổ phiếu tại những mức giá này. Ví dụ, một cổ phiếu đang giảm về giá sàn và có lượng bán chờ rất lớn nhưng không có đủ lực mua đối ứng. Nhà đầu tư muốn bán có thể không thực hiện được giao dịch ngay cả khi đã đặt lệnh ở giá sàn. Ngược lại, cổ phiếu tăng trần nhưng không có đủ người bán cũng có thể khiến nhà đầu tư không mua được cổ phiếu.</p>
+<h2 id="4-1-8-mau-sac-tren-bang-gia-chung-khoan-viet-nam">4.1.8. Màu sắc trên bảng giá chứng khoán Việt Nam</h2>
+<p>Một đặc điểm dễ nhận biết của bảng giá chứng khoán Việt Nam là màu sắc được sử dụng để thể hiện trạng thái biến động giá.</p>
+<p><strong>Ví dụ:</strong> giá tham chiếu của ABC là 50,000 đồng (trần 53,500; sàn 46,500):</p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 28%"/>
+<col style="width: 28%"/>
+<col style="width: 42%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Giá</strong></th>
+<th><strong>Màu</strong></th>
+<th><strong>Ý nghĩa</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>53,500</td>
+<td>🟣 Tím</td>
+<td>Bằng giá trần</td>
+</tr>
+<tr class="even">
+<td>50,500</td>
+<td>🟢 Xanh lá</td>
+<td>Cao hơn tham chiếu, thấp hơn trần</td>
+</tr>
+<tr class="odd">
+<td>50,000</td>
+<td>🟡 Vàng</td>
+<td>Bằng giá tham chiếu</td>
+</tr>
+<tr class="even">
+<td>49,500</td>
+<td>🔴 Đỏ</td>
+<td>Thấp hơn tham chiếu, cao hơn sàn</td>
+</tr>
+<tr class="odd">
+<td>46,500</td>
+<td>🔵 Xanh lam</td>
+<td>Bằng giá sàn</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nhà đầu tư cần nhớ rằng màu sắc thể hiện biến động giá so với giá tham chiếu, không phải đánh giá cổ phiếu tốt hay xấu. Một cổ phiếu màu xanh không nhất thiết là một khoản đầu tư tốt. Tương tự, cổ phiếu màu đỏ không đồng nghĩa doanh nghiệp đang hoạt động kém hiệu quả.</p>
+<div class="bx bx-source"><p>Nguồn tham khảo: Quy chế giao dịch VNX (Quyết định 22/QĐ-HĐTV ngày 16/3/2026); Thông tư 139/2025/TT-BTC; tài liệu hệ thống KRX của SSI, DNSE, Vietcap, KIS VN, ACBS (loại lệnh, sửa lệnh, phiên giao dịch); Nghị định 155/2020/NĐ-CP; CFA Institute – <em>Market Organization and Structure</em> (order book, bid-ask spread, order precedence); CFI – <em>Bid-Ask Spread</em>, <em>Liquidity</em> (truy cập 30/11/2026).</p></div><nav class="art-nav" aria-label="Bài khác"><a class="next" href="../../getting-started/bang-dien-tu/4-2-gia-dat-mua-va-gia-dat-ban.html"><small>Bài tiếp →</small><b>Giá đặt mua và giá đặt bán</b></a></nav></article></div></section></main>
+<footer class="mx-footer"><div class="wrap">
+<div class="mx-foot-grid">
+<div><a class="mx-logo" href="../../index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#DCEFE4"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#B9D98C"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#DCEFE4"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<p class="mx-foot-about">Kiến thức, tài liệu học tập và công cụ thực hành về tài chính, đầu tư và quản lý tài chính cá nhân.</p></div>
+<div><h4>Khám phá</h4><ul><li><a href="../../approach.html">Cách tiếp cận</a></li><li><a href="../../resources.html">Kiến thức</a></li><li><a href="../../demo.html">Demo</a></li><li><a href="../../ebooks.html">Tài liệu</a></li><li><a href="../../tools.html">Excel/Sheets</a></li><li><a href="../../prompts.html">Prompt AI</a></li><li><a href="../../about.html">Về chúng tôi</a></li></ul></div>
+<div><h4>Kiến thức</h4><ul><li><a href="../../resources-getting-started.html">Thị trường chứng khoán Việt Nam</a></li><li><a href="../../resources-financial-statements.html">Báo cáo tài chính</a></li><li><a href="../../resources-valuation.html">Định giá đầu tư</a></li><li><a href="../../resources-gold.html">Vàng</a></li></ul></div>
+<div><h4>&nbsp;</h4><ul><li><a href="../../login.html">Đăng nhập</a></li></ul></div>
+</div>
+<div class="mx-foot-bottom"><span class="mx-disclaimer">Nội dung trên Myrax chỉ phục vụ mục đích học tập và nghiên cứu, không phải tư vấn đầu tư hay khuyến nghị mua, bán, nắm giữ bất kỳ tài sản nào.</span><span>© 2026 Myrax · myrax.on.vn</span></div>
+</div></footer>
+<script src="../../assets/search-index.js"></script><script src="../../assets/site.js"></script>
+</body></html>
