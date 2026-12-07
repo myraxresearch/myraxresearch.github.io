@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chiết khấu dòng tiền (DCF Valuation) | Myrax</title>
+<meta name="description" content="So sánh FCFF và FCFE. Phần 04 · Định giá · Chiết khấu dòng tiền (DCF Valuation). Myrax.">
+<link rel="canonical" href="https://myrax.on.vn/en/valuation/dinh-gia-dcf/fcff-vs-fcfe.html">
+<link rel="alternate" hreflang="vi" href="../../../valuation/dinh-gia-dcf/fcff-vs-fcfe.html">
+<link rel="alternate" hreflang="en" href="../../../en/valuation/dinh-gia-dcf/fcff-vs-fcfe.html">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('.article'),{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+</head><body data-root="../../../">
+<header class="mx-header"><div class="wrap mx-bar">
+<a class="mx-logo" href="../../../en/index.html" aria-label="Myrax – Home"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#0B2B26"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#1F6B52"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#0B2B26"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<nav class="mx-nav" aria-label="Main menu"><ul>
+<li><a class="mx-link" href="../../../en/approach.html">Approach</a></li><li class="mx-dd"><button class="mx-link active" aria-expanded="false" aria-haspopup="true">Resources <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><div class="mx-menu"><div class="mx-menu-head"><span>Resources</span><a href="../../../en/resources.html">All →</a></div><a class="mx-item stack" href="../../../en/resources-getting-started.html"><span>Vietnam Stock Market</span><small>How the Vietnamese stock market works, for beginners.</small></a><a class="mx-item stack" href="../../../en/resources-financial-statements.html"><span>Financial Statements</span><small>Read and analyse financial statements, from the basics to ratios.</small></a><a class="mx-item stack" href="../../../en/resources-valuation.html"><span>Valuation</span><small>Valuation methods and investment analysis.</small></a><a class="mx-item stack" href="../../../en/resources-gold.html"><span>Gold</span><small>How the gold market works and what drives gold prices.</small></a></div></li><li><a class="mx-link" href="../../../en/demo.html">Demo</a></li><li><a class="mx-link" href="../../../en/ebooks.html">Ebooks</a></li><li><a class="mx-link" href="../../../en/tools.html">Tools</a></li><li><a class="mx-link" href="../../../en/prompts.html">AI Prompts</a></li><li><a class="mx-link" href="../../../en/about.html">About Us</a></li>
+</ul></nav>
+<div class="mx-actions">
+<div class="mx-lang" role="group" aria-label="Language"><a href="../../../valuation/dinh-gia-dcf/fcff-vs-fcfe.html" lang="vi" class="" title="Tiếng Việt">VI</a><a href="../../../en/valuation/dinh-gia-dcf/fcff-vs-fcfe.html" lang="en" class="on" title="English">EN</a></div>
+<button class="mx-icon-btn" data-search aria-label="Search (press /)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+<a class="mx-btn mx-btn-ghost" href="../../../en/login.html" aria-label="Login"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Login</span></a>
+<button class="mx-icon-btn mx-burger" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></div></header>
+<div class="mx-search" id="mx-search" role="dialog" aria-label="Search"><div class="mx-search-box">
+<div class="mx-search-input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Search articles, ratios, products…" aria-label="Keyword"><kbd>Esc</kbd></div>
+<div class="mx-results"></div></div></div>
+<main><section class="pg-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../../en/index.html">Home</a><span class="sep">/</span><a href="../../../en/resources.html">Resources</a><span class="sep">/</span><a href="../../../en/resources-valuation.html">Valuation</a><span class="sep">/</span><a href="../../../en/valuation/dinh-gia-dcf.html">Discounted Cash Flow (DCF) Valuation</a><span class="sep">/</span><span>Chiết khấu dòng tiền (DCF Valuation)</span></nav><p class="eyebrow">Phần 04 · Định giá · Chiết khấu dòng tiền (DCF Valuation)</p><h1>So sánh FCFF và FCFE</h1></div></section><section class="pg-section"><div class="wrap art-layout"><aside class="art-toc"><details open><summary>Contents</summary><ol><li><a href="#hai-dong-tien-hai-doi-tuong"><b>1</b><span>Hai dòng tiền, hai đối tượng</span></a></li><li><a href="#ung-dung-trong-dinh-gia-dcf"><b>2</b><span>Ứng dụng trong định giá DCF</span></a></li></ol></details><details open class="sib"><summary>In this article</summary><ol><li><a class="" href="../../../en/valuation/dinh-gia-dcf/tvm.html"><b>1</b><span>Time Value of Money</span></a></li><li><a class="" href="../../../en/valuation/dinh-gia-dcf/discount-rate.html"><b>2</b><span>Discount Rate</span></a></li><li><a class="" href="../../../en/valuation/dinh-gia-dcf/fcff.html"><b>3</b><span>Free Cash Flow to Firm (FCFF)</span></a></li><li><a class="" href="../../../en/valuation/dinh-gia-dcf/fcfe.html"><b>4</b><span>Free Cash Flow to Equity (FCFE)</span></a></li><li><a class="cur" href="../../../en/valuation/dinh-gia-dcf/fcff-vs-fcfe.html"><b>5</b><span>Chiết khấu dòng tiền (DCF Valuation)</span></a></li><li><a class="" href="../../../en/valuation/dinh-gia-dcf/wacc.html"><b>6</b><span>Weighted Average Cost of Capital (WACC)</span></a></li><li><a class="" href="../../../en/valuation/dinh-gia-dcf/cost-of-equity.html"><b>7</b><span>Cost of Equity</span></a></li><li><a class="" href="../../../en/valuation/dinh-gia-dcf/cost-of-debt.html"><b>8</b><span>Cost of Debt</span></a></li><li><a class="" href="../../../en/valuation/dinh-gia-dcf/terminal-value.html"><b>9</b><span>Terminal Value (TV)</span></a></li><li><a class="" href="../../../en/valuation/dinh-gia-dcf/ev-equity-value.html"><b>10</b><span>Enterprise Value and Equity Value</span></a></li><li><a class="" href="../../../en/valuation/dinh-gia-dcf/dcf-valuation.html"><b>11</b><span>DCF Valuation</span></a></li><li><a class="" href="../../../en/valuation/dinh-gia-dcf/intrinsic-value-per-share.html"><b>12</b><span>Intrinsic Value per Share</span></a></li></ol></details></aside><article class="article" lang="vi"><p class="art-solo back"><a href="../../../en/valuation/dinh-gia-dcf.html"><span>←</span> Back to the main article: Discounted Cash Flow (DCF) Valuation</a></p><figure><img alt="" height="653" loading="lazy" src="../../../assets/articles/fcff-vs-fcfe/hinh-01.png" width="1500"/></figure>
+<h2 id="hai-dong-tien-hai-doi-tuong">Hai dòng tiền, hai đối tượng</h2>
+<p>FCFF và FCFE đều đo dòng tiền tự do từ hoạt động kinh doanh, nhưng khác nhau về <strong>đối tượng hưởng</strong> và <strong>cách xử lý nợ vay</strong>:</p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Tiêu chí</strong></th>
+<th><strong>FCFF</strong></th>
+<th><strong>FCFE</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Đối tượng hưởng dòng tiền</td>
+<td>Chủ nợ và cổ đông</td>
+<td>Cổ đông</td>
+</tr>
+<tr class="even">
+<td>Xuất phát từ</td>
+<td>EBIT (NOPAT)</td>
+<td>Net Income</td>
+</tr>
+<tr class="odd">
+<td>Lãi vay</td>
+<td>Không trừ</td>
+<td>Đã trừ trong NI</td>
+</tr>
+<tr class="even">
+<td>Vay mới / trả nợ gốc</td>
+<td>Không tính</td>
+<td>Có tính (Net Borrowing)</td>
+</tr>
+<tr class="odd">
+<td>Tỷ lệ chiết khấu</td>
+<td>WACC</td>
+<td>Cost of Equity</td>
+</tr>
+<tr class="even">
+<td>Kết quả định giá</td>
+<td>Enterprise Value</td>
+<td>Equity Value</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ung-dung-trong-dinh-gia-dcf">Ứng dụng trong định giá DCF</h2>
+<p><strong>FCFF</strong> dùng khi muốn định giá <strong>toàn bộ hoạt động kinh doanh</strong>, không phụ thuộc cách doanh nghiệp tài trợ. Chiết khấu FCFF bằng WACC ra <strong>Enterprise Value</strong>; muốn ra Equity Value cần trừ nợ vay ròng và điều chỉnh các khoản phi hoạt động (xem bài <em>EV and Equity Value</em>).</p>
+<p><strong>FCFE</strong> dùng khi muốn định giá <strong>trực tiếp phần của cổ đông</strong>. Vì FCFE đã phản ánh lãi vay, vay mới và trả nợ, nó được chiết khấu bằng Cost of Equity để ra <strong>Equity Value</strong>.</p>
+<p><strong>Chọn phương pháp nào?</strong></p>
+<ul>
+<li><strong>FCFF</strong> phù hợp hơn khi cơ cấu vốn phức tạp, đòn bẩy dự kiến thay đổi, hoặc FCFE âm do đang trả nợ lớn.</li>
+<li><strong>FCFE</strong> phù hợp hơn khi chính sách vay nợ ổn định và dự báo được vay mới, lịch trả nợ.</li>
+<li><strong>Ngân hàng, công ty tài chính:</strong> nợ là “nguyên liệu” kinh doanh nên khó tách FCFF; thường dùng FCFE, mô hình cổ tức (DDM) hoặc lợi nhuận thặng dư (Residual Income).</li>
+</ul>
+<div class="bx bx-note"><p>Nếu giả định nhất quán (cơ cấu vốn, chi phí vốn, tăng trưởng), hai phương pháp về lý thuyết cho <strong>cùng một Equity Value</strong>. Kết quả lệch nhiều là dấu hiệu giả định chưa nhất quán.</p></div>
+<div class="bx bx-key"><div class="bx-title">🌱 Ghi nhớ nhanh</div><p>✔ FCFF → WACC → EV → trừ nợ ròng → Equity Value.</p><p>✔ FCFE → Cost of Equity → Equity Value trực tiếp.</p></div>
+<div class="bx bx-source"><p>Nguồn tham khảo: CFA Institute – <em>Equity Valuation: Free Cash Flow Valuation</em>; Aswath Damodaran – <em>Investment Valuation</em>.</p></div><nav class="art-nav" aria-label="More articles"><a class="prev" href="../../../en/valuation/dinh-gia-dcf/fcfe.html"><small>← Previous</small><b>Free Cash Flow to Equity (FCFE)</b></a><a class="next" href="../../../en/valuation/dinh-gia-dcf/wacc.html"><small>Next →</small><b>Weighted Average Cost of Capital (WACC)</b></a></nav></article></div></section></main>
+<footer class="mx-footer"><div class="wrap">
+<div class="mx-foot-grid">
+<div><a class="mx-logo" href="../../../en/index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#DCEFE4"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#B9D98C"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#DCEFE4"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<p class="mx-foot-about">Knowledge, learning materials and practical tools for finance, investing and personal finance.</p></div>
+<div><h4>Explore</h4><ul><li><a href="../../../en/approach.html">Approach</a></li><li><a href="../../../en/resources.html">Resources</a></li><li><a href="../../../en/demo.html">Demo</a></li><li><a href="../../../en/ebooks.html">Ebooks</a></li><li><a href="../../../en/tools.html">Tools</a></li><li><a href="../../../en/prompts.html">AI Prompts</a></li><li><a href="../../../en/about.html">About Us</a></li></ul></div>
+<div><h4>Resources</h4><ul><li><a href="../../../en/resources-getting-started.html">Vietnam Stock Market</a></li><li><a href="../../../en/resources-financial-statements.html">Financial Statements</a></li><li><a href="../../../en/resources-valuation.html">Valuation</a></li><li><a href="../../../en/resources-gold.html">Gold</a></li></ul></div>
+<div><h4>&nbsp;</h4><ul><li><a href="../../../en/login.html">Login</a></li></ul></div>
+</div>
+<div class="mx-foot-bottom"><span class="mx-disclaimer">Content on Myrax is for learning and research only. It is not investment advice or a recommendation to buy, sell or hold any asset.</span><span>© 2026 Myrax · myrax.on.vn</span></div>
+</div></footer>
+<script src="../../../assets/search-index-en.js"></script><script src="../../../assets/site.js"></script>
+</body></html>
