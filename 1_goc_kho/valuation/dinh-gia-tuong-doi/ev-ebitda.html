@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enterprise Value to EBITDA – Hệ số giá trị doanh nghiệp trên EBITDA | Myrax</title>
+<meta name="description" content="EV/EBITDA – Enterprise Value to EBITDA – Hệ số giá trị doanh nghiệp trên EBITDA. Phần 04 · Định giá · Định giá tương đối (Relative Valuation). Myrax.">
+<link rel="canonical" href="https://myrax.on.vn/valuation/dinh-gia-tuong-doi/ev-ebitda.html">
+<link rel="alternate" hreflang="vi" href="../../valuation/dinh-gia-tuong-doi/ev-ebitda.html">
+<link rel="alternate" hreflang="en" href="../../en/valuation/dinh-gia-tuong-doi/ev-ebitda.html">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('.article'),{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+</head><body data-root="../../">
+<header class="mx-header"><div class="wrap mx-bar">
+<a class="mx-logo" href="../../index.html" aria-label="Myrax – Trang chủ"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#0B2B26"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#1F6B52"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#0B2B26"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<nav class="mx-nav" aria-label="Menu chính"><ul>
+<li><a class="mx-link" href="../../approach.html">Cách tiếp cận</a></li><li class="mx-dd"><button class="mx-link active" aria-expanded="false" aria-haspopup="true">Kiến thức <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><div class="mx-menu"><div class="mx-menu-head"><span>Kiến thức</span><a href="../../resources.html">Tất cả →</a></div><a class="mx-item stack" href="../../resources-getting-started.html"><span>Thị trường chứng khoán Việt Nam</span><small>Cách thị trường chứng khoán Việt Nam vận hành, cho người mới bắt đầu.</small></a><a class="mx-item stack" href="../../resources-financial-statements.html"><span>Báo cáo tài chính</span><small>Đọc hiểu và phân tích báo cáo tài chính, từ nền tảng đến tỷ số.</small></a><a class="mx-item stack" href="../../resources-valuation.html"><span>Định giá đầu tư</span><small>Các phương pháp định giá và phân tích đầu tư.</small></a><a class="mx-item stack" href="../../resources-gold.html"><span>Vàng</span><small>Thị trường vàng vận hành ra sao và điều gì tác động đến giá vàng.</small></a></div></li><li><a class="mx-link" href="../../demo.html">Demo</a></li><li><a class="mx-link" href="../../ebooks.html">Tài liệu</a></li><li><a class="mx-link" href="../../tools.html">Excel/Sheets</a></li><li><a class="mx-link" href="../../prompts.html">Prompt AI</a></li><li><a class="mx-link" href="../../about.html">Về chúng tôi</a></li>
+</ul></nav>
+<div class="mx-actions">
+<div class="mx-lang" role="group" aria-label="Ngôn ngữ"><a href="../../valuation/dinh-gia-tuong-doi/ev-ebitda.html" lang="vi" class="on" title="Tiếng Việt">VI</a><a href="../../en/valuation/dinh-gia-tuong-doi/ev-ebitda.html" lang="en" class="" title="English">EN</a></div>
+<button class="mx-icon-btn" data-search aria-label="Tìm kiếm (phím /)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+<a class="mx-btn mx-btn-ghost" href="../../login.html" aria-label="Đăng nhập"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Đăng nhập</span></a>
+<button class="mx-icon-btn mx-burger" aria-label="Mở menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></div></header>
+<div class="mx-search" id="mx-search" role="dialog" aria-label="Tìm kiếm"><div class="mx-search-box">
+<div class="mx-search-input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Tìm bài viết, chỉ số, tài liệu…" aria-label="Từ khóa"><kbd>Esc</kbd></div>
+<div class="mx-results"></div></div></div>
+<main><section class="pg-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Trang chủ</a><span class="sep">/</span><a href="../../resources.html">Kiến thức</a><span class="sep">/</span><a href="../../resources-valuation.html">Định giá đầu tư</a><span class="sep">/</span><a href="../../valuation/dinh-gia-tuong-doi.html">Định giá tương đối và các hệ số định giá</a><span class="sep">/</span><span>Enterprise Value to EBITDA – Hệ số giá trị doanh nghiệp trên EBITDA</span></nav><p class="eyebrow">Phần 04 · Định giá · Định giá tương đối (Relative Valuation)</p><h1>EV/EBITDA – Enterprise Value to EBITDA – Hệ số giá trị doanh nghiệp trên EBITDA</h1></div></section><section class="pg-section"><div class="wrap art-layout"><aside class="art-toc"><details open><summary>Mục lục</summary><ol><li><a href="#dinh-nghia"><b>1</b><span>Định nghĩa</span></a></li><li><a href="#cong-thuc"><b>2</b><span>Công thức</span></a></li><li><a href="#vi-sao-dung-ev-thay-cho-von-hoa"><b>3</b><span>Vì sao dùng EV thay cho vốn hóa?</span></a></li><li><a href="#uu-diem-va-han-che"><b>4</b><span>Ưu điểm và hạn chế</span></a></li></ol></details><details open class="sib"><summary>Cùng bài</summary><ol><li><a class="" href="../../valuation/dinh-gia-tuong-doi/pe.html"><b>1</b><span>Price-to-Earnings Ratio – Hệ số giá trên lợi nhuận</span></a></li><li><a class="" href="../../valuation/dinh-gia-tuong-doi/pb.html"><b>2</b><span>Price-to-Book Ratio – Hệ số giá trên giá trị sổ sách</span></a></li><li><a class="" href="../../valuation/dinh-gia-tuong-doi/ps.html"><b>3</b><span>Price-to-Sales Ratio – Hệ số giá trên doanh thu</span></a></li><li><a class="cur" href="../../valuation/dinh-gia-tuong-doi/ev-ebitda.html"><b>4</b><span>Enterprise Value to EBITDA – Hệ số giá trị doanh nghiệp trên EBITDA</span></a></li><li><a class="" href="../../valuation/dinh-gia-tuong-doi/ev-ebit.html"><b>5</b><span>Enterprise Value to EBIT – Hệ số giá trị doanh nghiệp trên EBIT</span></a></li><li><a class="" href="../../valuation/dinh-gia-tuong-doi/dividend-yield.html"><b>6</b><span>Tỷ suất cổ tức</span></a></li><li><a class="" href="../../valuation/dinh-gia-tuong-doi/peg.html"><b>7</b><span>Price/Earnings to Growth – Hệ số P/E trên tăng trưởng lợi nhuận</span></a></li><li><a class="" href="../../valuation/dinh-gia-tuong-doi/other-multiples.html"><b>8</b><span>Các hệ số định giá bổ sung</span></a></li><li><a class="" href="../../valuation/dinh-gia-tuong-doi/trailing-forward.html"><b>9</b><span>Hệ số quá khứ và dự báo</span></a></li></ol></details></aside><article class="article" lang="vi"><p class="art-solo back"><a href="../../valuation/dinh-gia-tuong-doi.html"><span>←</span> Về bài chính: Định giá tương đối và các hệ số định giá</a></p><figure><img alt="" height="653" loading="lazy" src="../../assets/articles/ev-ebitda/hinh-01.png" width="1500"/></figure>
+<h2 id="dinh-nghia">Định nghĩa</h2>
+<p>EV/EBITDA so sánh <strong>giá trị doanh nghiệp (Enterprise Value – EV)</strong> với <strong>EBITDA</strong> (lợi nhuận trước lãi vay, thuế và khấu hao). Hệ số cho biết thị trường định giá doanh nghiệp bằng bao nhiêu lần EBITDA trong một kỳ, thường là 12 tháng gần nhất hoặc một năm tài chính.</p>
+<h2 id="cong-thuc">Công thức</h2>
+<div class="bx bx-formula"><p><span class="math display">\[\text{EV/EBITDA} = \frac{\text{Enterprise Value}}{\text{EBITDA}}\]</span></p><p><span class="math display">\[\text{EBITDA} = \text{EBIT} + \text{Depreciation} + \text{Amortization}\]</span></p></div>
+<p><strong>Enterprise Value</strong> là giá trị của toàn bộ doanh nghiệp, cho cả cổ đông và chủ nợ:</p>
+<div class="bx bx-formula"><p><span class="math display">\[\text{EV} = \text{Market Cap} + \text{Debt} + \text{Preferred Shares} + \text{NCI} - \text{Cash \&amp;Equivalents}\]</span></p></div>
+<p>Với phần lớn doanh nghiệp niêm yết Việt Nam (không có cổ phiếu ưu đãi, NCI nhỏ), công thức rút gọn thường dùng là <strong>EV = Vốn hóa + Nợ vay chịu lãi − Tiền và tương đương tiền</strong>.</p>
+<figure><img alt="" height="706" loading="lazy" src="../../assets/articles/ev-ebitda/hinh-02.png" width="1500"/></figure>
+<p class="bx-solo-title">📌 Ví dụ minh họa</p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Chỉ tiêu</strong></th>
+<th><strong>Giá trị (tỷ đồng)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Vốn hóa thị trường</td>
+<td>30,000</td>
+</tr>
+<tr class="even">
+<td>+ Nợ vay chịu lãi</td>
+<td>12,000</td>
+</tr>
+<tr class="odd">
+<td>− Tiền và tương đương tiền</td>
+<td>5,000</td>
+</tr>
+<tr class="even">
+<td><strong>= Enterprise Value</strong></td>
+<td><strong>37,000</strong></td>
+</tr>
+<tr class="odd">
+<td>EBITDA</td>
+<td>4,500</td>
+</tr>
+<tr class="even">
+<td><strong>EV/EBITDA</strong></td>
+<td><strong>≈ 8.22x</strong></td>
+</tr>
+</tbody>
+</table></div>
+<div class="bx bx-example"><p>EV = 30,000 + 12,000 − 5,000 = 37,000; EV/EBITDA = 37,000 / 4,500 ≈ 8.22x</p><p>→ EV tương đương khoảng 8.2 lần EBITDA hàng năm.</p></div>
+<h2 id="vi-sao-dung-ev-thay-cho-von-hoa">Vì sao dùng EV thay cho vốn hóa?</h2>
+<p>EBITDA được tính <strong>trước</strong> lãi vay, nên phản ánh kết quả kinh doanh trước ảnh hưởng của cơ cấu vốn. EV phản ánh giá trị của <strong>cả vốn chủ sở hữu và nợ vay ròng</strong>. Dùng EV làm tử số giúp tử số và mẫu số <strong>cùng phạm vi vốn</strong>, và so sánh được các doanh nghiệp có cơ cấu vốn khác nhau.</p>
+<p>Nếu lấy vốn hóa chia cho EBITDA, nhà đầu tư bỏ qua khác biệt về mức nợ. Ví dụ, hai doanh nghiệp có EBITDA tương đương nhưng một bên vay nhiều hơn: chỉ nhìn vốn hóa sẽ không phản ánh đúng nghĩa vụ tài chính khác nhau.</p>
+<h2 id="uu-diem-va-han-che">Ưu điểm và hạn chế</h2>
+<p><strong>Ưu điểm:</strong> so sánh được doanh nghiệp có mức nợ khác nhau; ít bị ảnh hưởng bởi khác biệt chính sách khấu hao (so với EV/EBIT). Thường dùng trong sản xuất, công nghiệp, viễn thông, hạ tầng, nơi có nhiều tài sản cố định và khấu hao lớn.</p>
+<p><strong>Hạn chế:</strong> EBITDA không phản ánh tiền thực tế tạo ra, vì chưa tính chi đầu tư (CapEx), nhu cầu vốn lưu động, lãi vay và thuế thực nộp. Hai doanh nghiệp cùng EBITDA nhưng một bên phải đầu tư máy móc lớn thường xuyên sẽ có dòng tiền tự do thấp hơn nhiều. Không nên dùng EV/EBITDA riêng lẻ để kết luận doanh nghiệp đang rẻ.</p>
+<div class="bx bx-note"><p><strong>IFRS 16:</strong> doanh nghiệp đi thuê nhiều tài sản có EBITDA cao hơn theo IFRS 16. Nếu EBITDA đã gồm tác động IFRS 16 thì EV cũng nên cộng <strong>nợ thuê</strong>, để tử số và mẫu số nhất quán.</p></div>
+<div class="bx bx-key"><div class="bx-title">🌱 Ghi nhớ nhanh</div><p>✔ EV = Vốn hóa + Nợ vay (+ cổ phiếu ưu đãi + NCI) − Tiền</p><p>✔ EV/EBITDA: so sánh “giá toàn doanh nghiệp” với lợi nhuận hoạt động trước khấu hao.</p></div>
+<div class="bx bx-source"><p>Nguồn tham khảo: CFA Institute – <em>Equity Valuation: Market-Based Valuation</em> (Enterprise value multiples); Corporate Finance Institute (CFI) – <em>EV/EBITDA</em>; IFRS 16.</p></div><nav class="art-nav" aria-label="Bài khác"><a class="prev" href="../../valuation/dinh-gia-tuong-doi/ps.html"><small>← Bài trước</small><b>Price-to-Sales Ratio – Hệ số giá trên doanh thu</b></a><a class="next" href="../../valuation/dinh-gia-tuong-doi/ev-ebit.html"><small>Bài tiếp →</small><b>Enterprise Value to EBIT – Hệ số giá trị doanh nghiệp trên EBIT</b></a></nav></article></div></section></main>
+<footer class="mx-footer"><div class="wrap">
+<div class="mx-foot-grid">
+<div><a class="mx-logo" href="../../index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#DCEFE4"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#B9D98C"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#DCEFE4"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<p class="mx-foot-about">Kiến thức, tài liệu học tập và công cụ thực hành về tài chính, đầu tư và quản lý tài chính cá nhân.</p></div>
+<div><h4>Khám phá</h4><ul><li><a href="../../approach.html">Cách tiếp cận</a></li><li><a href="../../resources.html">Kiến thức</a></li><li><a href="../../demo.html">Demo</a></li><li><a href="../../ebooks.html">Tài liệu</a></li><li><a href="../../tools.html">Excel/Sheets</a></li><li><a href="../../prompts.html">Prompt AI</a></li><li><a href="../../about.html">Về chúng tôi</a></li></ul></div>
+<div><h4>Kiến thức</h4><ul><li><a href="../../resources-getting-started.html">Thị trường chứng khoán Việt Nam</a></li><li><a href="../../resources-financial-statements.html">Báo cáo tài chính</a></li><li><a href="../../resources-valuation.html">Định giá đầu tư</a></li><li><a href="../../resources-gold.html">Vàng</a></li></ul></div>
+<div><h4>&nbsp;</h4><ul><li><a href="../../login.html">Đăng nhập</a></li></ul></div>
+</div>
+<div class="mx-foot-bottom"><span class="mx-disclaimer">Nội dung trên Myrax chỉ phục vụ mục đích học tập và nghiên cứu, không phải tư vấn đầu tư hay khuyến nghị mua, bán, nắm giữ bất kỳ tài sản nào.</span><span>© 2026 Myrax · myrax.on.vn</span></div>
+</div></footer>
+<script src="../../assets/search-index.js"></script><script src="../../assets/site.js"></script>
+</body></html>

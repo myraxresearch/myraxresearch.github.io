@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nền tảng giao dịch chứng khoán | Myrax</title>
+<meta name="description" content="Nền tảng giao dịch chứng khoán. Phần 00 · Bắt đầu · Bài 3.5 · Getting familiar with the trading platform. Myrax.">
+<link rel="canonical" href="https://myrax.on.vn/getting-started/mo-tai-khoan/3-5-nen-tang-giao-dich-chung-khoan.html">
+<link rel="alternate" hreflang="vi" href="../../getting-started/mo-tai-khoan/3-5-nen-tang-giao-dich-chung-khoan.html">
+<link rel="alternate" hreflang="en" href="../../en/getting-started/mo-tai-khoan/3-5-nen-tang-giao-dich-chung-khoan.html">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('.article'),{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+</head><body data-root="../../">
+<header class="mx-header"><div class="wrap mx-bar">
+<a class="mx-logo" href="../../index.html" aria-label="Myrax – Trang chủ"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#0B2B26"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#1F6B52"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#0B2B26"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<nav class="mx-nav" aria-label="Menu chính"><ul>
+<li><a class="mx-link" href="../../approach.html">Cách tiếp cận</a></li><li class="mx-dd"><button class="mx-link active" aria-expanded="false" aria-haspopup="true">Kiến thức <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><div class="mx-menu"><div class="mx-menu-head"><span>Kiến thức</span><a href="../../resources.html">Tất cả →</a></div><a class="mx-item stack" href="../../resources-getting-started.html"><span>Thị trường chứng khoán Việt Nam</span><small>Cách thị trường chứng khoán Việt Nam vận hành, cho người mới bắt đầu.</small></a><a class="mx-item stack" href="../../resources-financial-statements.html"><span>Báo cáo tài chính</span><small>Đọc hiểu và phân tích báo cáo tài chính, từ nền tảng đến tỷ số.</small></a><a class="mx-item stack" href="../../resources-valuation.html"><span>Định giá đầu tư</span><small>Các phương pháp định giá và phân tích đầu tư.</small></a><a class="mx-item stack" href="../../resources-gold.html"><span>Vàng</span><small>Thị trường vàng vận hành ra sao và điều gì tác động đến giá vàng.</small></a></div></li><li><a class="mx-link" href="../../demo.html">Demo</a></li><li><a class="mx-link" href="../../ebooks.html">Tài liệu</a></li><li><a class="mx-link" href="../../tools.html">Excel/Sheets</a></li><li><a class="mx-link" href="../../prompts.html">Prompt AI</a></li><li><a class="mx-link" href="../../about.html">Về chúng tôi</a></li>
+</ul></nav>
+<div class="mx-actions">
+<div class="mx-lang" role="group" aria-label="Ngôn ngữ"><a href="../../getting-started/mo-tai-khoan/3-5-nen-tang-giao-dich-chung-khoan.html" lang="vi" class="on" title="Tiếng Việt">VI</a><a href="../../en/getting-started/mo-tai-khoan/3-5-nen-tang-giao-dich-chung-khoan.html" lang="en" class="" title="English">EN</a></div>
+<button class="mx-icon-btn" data-search aria-label="Tìm kiếm (phím /)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+<a class="mx-btn mx-btn-ghost" href="../../login.html" aria-label="Đăng nhập"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Đăng nhập</span></a>
+<button class="mx-icon-btn mx-burger" aria-label="Mở menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></div></header>
+<div class="mx-search" id="mx-search" role="dialog" aria-label="Tìm kiếm"><div class="mx-search-box">
+<div class="mx-search-input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Tìm bài viết, chỉ số, tài liệu…" aria-label="Từ khóa"><kbd>Esc</kbd></div>
+<div class="mx-results"></div></div></div>
+<main><section class="pg-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Trang chủ</a><span class="sep">/</span><a href="../../resources.html">Kiến thức</a><span class="sep">/</span><a href="../../resources-getting-started.html">Thị trường chứng khoán Việt Nam</a><span class="sep">/</span><a href="../../getting-started/mo-tai-khoan.html">Mở tài khoản giao dịch chứng khoán</a><span class="sep">/</span><span>Nền tảng giao dịch chứng khoán</span></nav><p class="eyebrow">Phần 00 · Bắt đầu · Bài 3.5 · Getting familiar with the trading platform</p><h1>Nền tảng giao dịch chứng khoán</h1></div></section><section class="pg-section"><div class="wrap art-layout"><aside class="art-toc"><details open><summary>Mục lục</summary><ol><li><a href="#3-5-1-bang-gia-chung-khoan-market-watch-stock-board"><b>1</b><span>3.5.1. Bảng giá chứng khoán – Market Watch / Stock Board</span></a></li><li><a href="#3-5-2-tim-kiem-co-phieu-stock-search"><b>2</b><span>3.5.2. Tìm kiếm cổ phiếu – Stock Search</span></a></li><li><a href="#3-5-3-dat-lenh-mua-va-ban-buy-and-sell-orders"><b>3</b><span>3.5.3. Đặt lệnh mua và bán – Buy and Sell Orders</span></a></li><li><a href="#3-5-4-so-lenh-mua-va-ban-order-book"><b>4</b><span>3.5.4. Sổ lệnh mua và bán – Order Book</span></a></li><li><a href="#3-5-5-lich-su-lenh-order-history"><b>5</b><span>3.5.5. Lịch sử lệnh – Order History</span></a></li><li><a href="#3-5-6-danh-muc-dau-tu-portfolio-holdings"><b>6</b><span>3.5.6. Danh mục đầu tư – Portfolio / Holdings</span></a></li><li><a href="#3-5-7-so-du-tien-cash-balance"><b>7</b><span>3.5.7. Số dư tiền – Cash Balance</span></a></li><li><a href="#3-5-8-suc-mua-buying-power"><b>8</b><span>3.5.8. Sức mua – Buying Power</span></a></li><li><a href="#3-5-9-lich-su-giao-dich-transaction-history"><b>9</b><span>3.5.9. Lịch sử giao dịch – Transaction History</span></a></li><li><a href="#3-5-10-nop-va-rut-tien-deposit-and-withdrawal"><b>10</b><span>3.5.10. Nộp và rút tiền – Deposit and Withdrawal</span></a></li></ol></details><details open class="sib"><summary>Cùng bài</summary><ol><li><a class="" href="../../getting-started/mo-tai-khoan/3-1-tai-khoan-giao-dich-chung-khoan.html"><b>1</b><span>Tài khoản giao dịch chứng khoán</span></a></li><li><a class="" href="../../getting-started/mo-tai-khoan/3-2-dieu-kien-mo-tai-khoan.html"><b>2</b><span>Điều kiện mở tài khoản</span></a></li><li><a class="" href="../../getting-started/mo-tai-khoan/3-3-mo-tai-khoan-online-ekyc.html"><b>3</b><span>Mở tài khoản online (eKYC)</span></a></li><li><a class="" href="../../getting-started/mo-tai-khoan/3-4-chuyen-tien-vao-tai-khoan-chung.html"><b>4</b><span>Chuyển tiền vào tài khoản chứng khoán</span></a></li><li><a class="cur" href="../../getting-started/mo-tai-khoan/3-5-nen-tang-giao-dich-chung-khoan.html"><b>5</b><span>Nền tảng giao dịch chứng khoán</span></a></li></ol></details></aside><article class="article" lang="vi"><p class="art-solo back"><a href="../../getting-started/mo-tai-khoan.html"><span>←</span> Về bài chính: Mở tài khoản giao dịch chứng khoán</a></p><figure><img alt="" height="679" loading="lazy" src="../../assets/articles/3-5-nen-tang-giao-dich-chung-khoan/hinh-01.png" width="1490"/></figure>
+<p>Sau khi mở tài khoản và nạp tiền, nhà đầu tư có thể đăng nhập vào nền tảng giao dịch chứng khoán. Đối với người mới, giao diện giao dịch có thể khá phức tạp vì chứa nhiều thông tin như giá cổ phiếu, khối lượng giao dịch, bảng giá mua bán, biểu đồ, lệnh chờ và các chỉ số tài khoản. Tuy nhiên, bạn không cần phải hiểu tất cả chức năng ngay từ đầu. Điều quan trọng là làm quen với những chức năng cơ bản để biết cách:</p>
+<ul>
+<li><p>Tìm kiếm một cổ phiếu.</p></li>
+<li><p>Theo dõi giá và diễn biến giao dịch.</p></li>
+<li><p>Xem giá mua và giá bán trên thị trường.</p></li>
+<li><p>Đặt lệnh mua và bán.</p></li>
+<li><p>Kiểm tra trạng thái lệnh.</p></li>
+<li><p>Theo dõi tiền và chứng khoán đang sở hữu.</p></li>
+<li><p>Quản lý các giao dịch nộp và rút tiền.</p></li>
+</ul>
+<h2 id="3-5-1-bang-gia-chung-khoan-market-watch-stock-board">3.5.1. Bảng giá chứng khoán – Market Watch / Stock Board</h2>
+<p>Market Watch, còn gọi là Stock Board (Bảng giá chứng khoán), là màn hình hiển thị thông tin giao dịch của các cổ phiếu trên thị trường. Đây thường là một trong những màn hình đầu tiên mà nhà đầu tư nhìn thấy khi mở ứng dụng.</p>
+<p>Các thông tin thường được hiển thị bao gồm:</p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 31%"/>
+<col style="width: 68%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Thuật ngữ</strong></th>
+<th><strong>Ý nghĩa</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Stock Symbol</td>
+<td>Mã cổ phiếu</td>
+</tr>
+<tr class="even">
+<td>Last Price</td>
+<td>Giá khớp lệnh gần nhất</td>
+</tr>
+<tr class="odd">
+<td>Reference Price</td>
+<td>Giá tham chiếu</td>
+</tr>
+<tr class="even">
+<td>Ceiling Price</td>
+<td>Giá trần</td>
+</tr>
+<tr class="odd">
+<td>Floor Price</td>
+<td>Giá sàn</td>
+</tr>
+<tr class="even">
+<td>Change</td>
+<td>Mức thay đổi so với giá tham chiếu</td>
+</tr>
+<tr class="odd">
+<td>Change %</td>
+<td>Phần trăm thay đổi</td>
+</tr>
+<tr class="even">
+<td>Volume</td>
+<td>Khối lượng giao dịch</td>
+</tr>
+<tr class="odd">
+<td>Value</td>
+<td>Giá trị giao dịch</td>
+</tr>
+<tr class="even">
+<td>Bid Price</td>
+<td>Giá đặt mua</td>
+</tr>
+<tr class="odd">
+<td>Ask Price</td>
+<td>Giá đặt bán</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ví dụ:</strong> Giả sử bảng giá hiển thị cổ phiếu ABC (niêm yết HOSE, biên độ ±7%) như sau:</p>
+<figure><img alt="" height="862" loading="lazy" src="../../assets/articles/3-5-nen-tang-giao-dich-chung-khoan/hinh-02.png" width="1500"/></figure>
+<p>Trong ví dụ này:</p>
+<ul>
+<li><p>Giá tham chiếu là 20,000 đồng.</p></li>
+<li><p>Giá giao dịch gần nhất là 20,500 đồng.</p></li>
+<li><p>Giá cổ phiếu tăng 500 đồng, tương đương 2.5%.</p></li>
+<li><p>Giá trần (21,400) và giá sàn (18,600) là giới hạn giá được phép giao dịch trong phiên theo biên độ ±7% của HOSE.</p></li>
+</ul>
+<div class="bx bx-formula"><p><span class="math display">\[\text{Change \%} = \frac{\text{Last Price} - \text{Reference Price}}{\text{Reference Price}} \times 100\% = \frac{20,500 - 20,000}{20,000} \times 100\% = 2.5\%\]</span></p></div>
+<h2 id="3-5-2-tim-kiem-co-phieu-stock-search">3.5.2. Tìm kiếm cổ phiếu – Stock Search</h2>
+<p>Chức năng tìm kiếm giúp nhà đầu tư tìm một cổ phiếu theo mã giao dịch (Stock Symbol) hoặc tên doanh nghiệp. Ví dụ:</p>
+<ul>
+<li><p><strong>FPT</strong> – Công ty Cổ phần FPT</p></li>
+<li><p><strong>HPG</strong> – Công ty Cổ phần Tập đoàn Hòa Phát</p></li>
+<li><p><strong>VNM</strong> – Công ty Cổ phần Sữa Việt Nam</p></li>
+<li><p><strong>ACB</strong> – Ngân hàng TMCP Á Châu</p></li>
+</ul>
+<p>Khi tìm kiếm một mã cổ phiếu, nhà đầu tư thường có thể truy cập: Giá cổ phiếu hiện tại, biểu đồ giá, khối lượng và giá trị giao dịch, lịch sử giá, thông tin doanh nghiệp, thông tin tài chính và các sự kiện liên quan.</p>
+<h2 id="3-5-3-dat-lenh-mua-va-ban-buy-and-sell-orders">3.5.3. Đặt lệnh mua và bán – Buy and Sell Orders</h2>
+<p>Thông qua Buy Order và Sell Order, nhà đầu tư gửi yêu cầu mua hoặc bán chứng khoán vào hệ thống giao dịch. Khi đặt lệnh, thông thường bạn cần nhập:</p>
+<ol type="1">
+<li><p>Mã cổ phiếu.</p></li>
+<li><p>Loại lệnh.</p></li>
+<li><p>Giá đặt mua hoặc bán (nếu loại lệnh yêu cầu).</p></li>
+<li><p>Khối lượng giao dịch.</p></li>
+<li><p>Phương thức xác nhận lệnh.</p></li>
+</ol>
+<p><strong>Ví dụ:</strong> Bạn muốn mua 1,000 cổ phiếu ABC với giá 20,000 đồng/cổ phiếu. Bạn nhập:</p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 43%"/>
+<col style="width: 56%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Thông tin</strong></th>
+<th><strong>Giá trị</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mã cổ phiếu</td>
+<td>ABC</td>
+</tr>
+<tr class="even">
+<td>Loại lệnh</td>
+<td>LO</td>
+</tr>
+<tr class="odd">
+<td>Giá đặt mua</td>
+<td>20,000 đồng</td>
+</tr>
+<tr class="even">
+<td>Khối lượng</td>
+<td>1,000 cổ phiếu</td>
+</tr>
+<tr class="odd">
+<td>Giá trị lệnh (1,000 × 20,000)</td>
+<td>20,000,000 đồng</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sau khi xác nhận, hệ thống sẽ gửi lệnh đến hệ thống giao dịch của sở giao dịch tương ứng. Điều quan trọng cần hiểu là đặt lệnh không đồng nghĩa với khớp lệnh. Nếu có người bán cổ phiếu ABC ở mức giá phù hợp với điều kiện lệnh của bạn, giao dịch có thể được khớp toàn bộ hoặc một phần. Nếu không có người bán phù hợp, lệnh có thể tiếp tục chờ trong hệ thống cho đến khi được khớp, bị hủy hoặc hết hiệu lực.</p>
+<p>Một số loại lệnh phổ biến:</p>
+<ul>
+<li><p>LO (Limit Order): Lệnh giới hạn, nhà đầu tư chỉ định mức giá mua tối đa hoặc giá bán tối thiểu.</p></li>
+<li><p>ATO (At The Opening): Lệnh mua/bán tại giá mở cửa, chỉ dùng trong phiên khớp lệnh định kỳ mở cửa của <strong>HOSE</strong> (9:00–9:15).</p></li>
+<li><p>ATC (At The Closing): Lệnh mua/bán tại giá đóng cửa, dùng trong phiên định kỳ đóng cửa của <strong>HOSE và HNX</strong> (14:30–14:45).</p></li>
+<li><p>MTL (Market To Limit): Lệnh thị trường – khớp ngay với các mức giá đối ứng tốt nhất, phần chưa khớp chuyển thành lệnh LO. Dùng trong phiên khớp lệnh liên tục trên <strong>HOSE</strong> (thay lệnh MP từ khi vận hành hệ thống KRX tháng 5/2025) và <strong>HNX</strong>. HNX còn có lệnh MOK, MAK.</p></li>
+</ul>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 26%"/>
+<col style="width: 46%"/>
+<col style="width: 27%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Sàn</strong></th>
+<th><strong>Khớp lệnh định kỳ</strong></th>
+<th><strong>Khớp lệnh liên tục</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>HOSE</strong></td>
+<td>ATO (9:00–9:15), ATC (14:30–14:45), LO</td>
+<td>LO, MTL</td>
+</tr>
+<tr class="even">
+<td><strong>HNX</strong></td>
+<td>ATC (14:30–14:45), LO</td>
+<td>LO, MTL, MOK, MAK</td>
+</tr>
+<tr class="odd">
+<td><strong>UPCoM</strong></td>
+<td>–</td>
+<td>LO</td>
+</tr>
+</tbody>
+</table></div>
+<p>Đối với người mới, nên bắt đầu bằng việc tìm hiểu lệnh LO vì đây là loại lệnh cho phép bạn chủ động xác định mức giá muốn mua hoặc bán. Loại lệnh được hỗ trợ và thời gian nhận lệnh phụ thuộc vào sàn giao dịch và quy định giao dịch hiện hành.</p>
+<h2 id="3-5-4-so-lenh-mua-va-ban-order-book">3.5.4. Sổ lệnh mua và bán – Order Book</h2>
+<p>Order Book hiển thị các mức giá và khối lượng mà nhà đầu tư đang đặt mua hoặc đặt bán một cổ phiếu nhưng chưa được khớp. Đây là công cụ quan trọng giúp bạn quan sát cung và cầu của một cổ phiếu tại từng thời điểm. Xem lại phần <strong>Sổ lệnh</strong> trong hình ở mục 3.5.1:</p>
+<p>Trong ví dụ trên:</p>
+<ul>
+<li><p>Giá mua cao nhất (Best Bid) là 20,000 đồng.</p></li>
+<li><p>Giá bán thấp nhất (Best Ask) là 20,050 đồng.</p></li>
+<li><p>Khoảng chênh lệch giữa hai mức giá là 50 đồng.</p></li>
+</ul>
+<div class="bx bx-formula"><p><span class="math display">\[\text{Bid-Ask Spread} = \text{Best Ask} - \text{Best Bid} = 20,050 - 20,000 = 50\text{ đồng}\]</span></p></div>
+<p>Khoảng chênh lệch này được gọi là <strong>Bid-Ask Spread</strong>. Bid-Ask Spread phản ánh một phần thanh khoản và mức độ chênh lệch giữa giá mua và giá bán tại thời điểm quan sát. Một cổ phiếu có thanh khoản thấp thường có thể có khoảng chênh lệch giá mua – bán lớn hơn, khiến nhà đầu tư khó giao dịch ở mức giá mong muốn.</p>
+<h2 id="3-5-5-lich-su-lenh-order-history">3.5.5. Lịch sử lệnh – Order History</h2>
+<p>Chức năng này giúp nhà đầu tư theo dõi các lệnh đã đặt, bao gồm:</p>
+<ul>
+<li><p>Lệnh đã khớp (Filled).</p></li>
+<li><p>Lệnh khớp một phần (Partially Filled).</p></li>
+<li><p>Lệnh đang chờ (Pending).</p></li>
+<li><p>Lệnh đã hủy (Cancelled).</p></li>
+<li><p>Lệnh bị từ chối (Rejected).</p></li>
+<li><p>Lệnh hết hiệu lực (Expired).</p></li>
+</ul>
+<p><strong>Ví dụ:</strong> Bạn đặt lệnh mua 1,000 cổ phiếu ABC với giá 20,000 đồng. Nếu chỉ có 600 cổ phiếu được khớp, hệ thống có thể hiển thị:</p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 61%"/>
+<col style="width: 38%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Trạng thái</strong></th>
+<th><strong>Khối lượng</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Khối lượng đặt mua</td>
+<td>1,000</td>
+</tr>
+<tr class="even">
+<td>Khối lượng đã khớp</td>
+<td>600</td>
+</tr>
+<tr class="odd">
+<td>Khối lượng còn lại</td>
+<td>400</td>
+</tr>
+</tbody>
+</table></div>
+<p>Bạn cần kiểm tra trạng thái lệnh để biết mình đã thực sự mua được bao nhiêu cổ phiếu. Không nên chỉ nhìn vào số lượng cổ phiếu muốn mua mà mặc định rằng toàn bộ lệnh đã được thực hiện.</p>
+<h2 id="3-5-6-danh-muc-dau-tu-portfolio-holdings">3.5.6. Danh mục đầu tư – Portfolio / Holdings</h2>
+<p>Portfolio hoặc Holdings là khu vực hiển thị các chứng khoán mà nhà đầu tư đang nắm giữ. Thông thường, hệ thống sẽ cung cấp:</p>
+<ul>
+<li><p>Mã cổ phiếu.</p></li>
+<li><p>Số lượng đang sở hữu.</p></li>
+<li><p>Số lượng có thể bán.</p></li>
+<li><p>Giá vốn bình quân.</p></li>
+<li><p>Giá thị trường hiện tại.</p></li>
+<li><p>Giá trị danh mục.</p></li>
+<li><p>Lãi hoặc lỗ tạm tính.</p></li>
+</ul>
+<p><strong>Ví dụ:</strong> danh mục sau khi mua 1,000 cổ phiếu ABC giá 20,000 đồng (giá vốn đã gồm phí 0.15%) và giá thị trường hiện tại 20,500 đồng:</p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 9%"/>
+<col style="width: 13%"/>
+<col style="width: 17%"/>
+<col style="width: 14%"/>
+<col style="width: 11%"/>
+<col style="width: 14%"/>
+<col style="width: 18%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Mã</strong></th>
+<th><strong>SL sở hữu</strong></th>
+<th><strong>SL có thể bán</strong></th>
+<th><strong>Giá vốn BQ</strong></th>
+<th><strong>Giá TT</strong></th>
+<th><strong>Giá trị TT</strong></th>
+<th><strong>Lãi/lỗ tạm tính</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ABC</td>
+<td>1,000</td>
+<td>1,000</td>
+<td>20,030</td>
+<td>20,500</td>
+<td>20,500,000</td>
+<td>+470,000 (+2.35%)</td>
+</tr>
+</tbody>
+</table></div>
+<div class="bx bx-formula"><p><span class="math display">\[\text{Unrealized Gain/Loss} = \left( \text{Giá thị trường} - \text{Giá vốn bình quân} \right) \times \text{Số lượng} = (20,500 - 20,030) \times 1,000 = 470,000\]</span></p></div>
+<p>Một điểm cần phân biệt:</p>
+<ul>
+<li><p>Market Value: Giá trị thị trường của danh mục tại thời điểm hiện tại.</p></li>
+<li><p>Cost Basis: Giá vốn dùng để xác định chi phí đầu tư.</p></li>
+<li><p>Unrealized Gain/Loss: Lãi hoặc lỗ chưa thực hiện, tức khoản chênh lệch giữa giá trị hiện tại và giá vốn.</p></li>
+<li><p>Realized Gain/Loss: Lãi hoặc lỗ đã thực hiện sau khi bán chứng khoán.</p></li>
+</ul>
+<p>Lãi hoặc lỗ tạm tính không phải là lợi nhuận đã nhận được. Giá trị này có thể thay đổi liên tục theo biến động thị trường.</p>
+<h2 id="3-5-7-so-du-tien-cash-balance">3.5.7. Số dư tiền – Cash Balance</h2>
+<p>Cash Balance thể hiện số tiền được ghi nhận trong tài khoản giao dịch. Đây là thông tin cần theo dõi thường xuyên để tránh đặt lệnh mua vượt quá số tiền có thể sử dụng.</p>
+<p><strong>Ví dụ:</strong> Bạn nạp 50 triệu đồng vào tài khoản và mua cổ phiếu với giá trị 20 triệu đồng. Nếu không có giao dịch nào khác, số dư tiền sẽ giảm tương ứng với giá trị thanh toán và phí liên quan. Tuy nhiên, số tiền hiển thị có thể chịu ảnh hưởng bởi các khoản tiền đang chờ thanh toán, nghĩa vụ thanh toán và các dịch vụ tài chính khác.</p>
+<h2 id="3-5-8-suc-mua-buying-power">3.5.8. Sức mua – Buying Power</h2>
+<p>Buying Power là số tiền mà hệ thống cho phép nhà đầu tư sử dụng để đặt lệnh mua chứng khoán tại một thời điểm. Đây là một khái niệm quan trọng vì Buying Power không nhất thiết bằng Cash Balance.</p>
+<p><strong>Ví dụ:</strong></p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Chỉ tiêu</strong></th>
+<th><strong>Giá trị</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cash Balance</td>
+<td>50 triệu đồng</td>
+</tr>
+<tr class="even">
+<td>Buying Power</td>
+<td>50 triệu đồng</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nếu tài khoản không sử dụng margin và không có các khoản nghĩa vụ khác, hai chỉ tiêu có thể bằng nhau. Tuy nhiên, nếu nhà đầu tư sử dụng margin, Buying Power có thể lớn hơn số tiền mặt hiện có.</p>
+<p><strong>Ví dụ minh họa:</strong></p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 70%"/>
+<col style="width: 29%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Chỉ tiêu</strong></th>
+<th><strong>Giá trị</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tiền tự có</td>
+<td>50 triệu đồng</td>
+</tr>
+<tr class="even">
+<td>Hạn mức vay margin còn sử dụng</td>
+<td>25 triệu đồng</td>
+</tr>
+<tr class="odd">
+<td>Buying Power</td>
+<td>75 triệu đồng</td>
+</tr>
+</tbody>
+</table></div>
+<div class="bx bx-formula"><p><span class="math display">\[\text{Buying Power} = \text{Tiền có thể dùng} + \text{Hạn mức margin còn lại} = 50 + 25 = 75\text{ triệu đồng}\]</span></p></div>
+<p>Như vậy, nhà đầu tư có thể được phép đặt lệnh mua lên đến 75 triệu đồng, nhưng 25 triệu đồng trong đó là tiền vay. Buying Power lớn hơn Cash Balance không có nghĩa là nhà đầu tư có thêm tài sản miễn phí. Phần tiền vay margin phát sinh nghĩa vụ trả nợ và lãi vay, đồng thời làm tăng rủi ro thua lỗ.</p>
+<h2 id="3-5-9-lich-su-giao-dich-transaction-history">3.5.9. Lịch sử giao dịch – Transaction History</h2>
+<p>Transaction History giúp nhà đầu tư theo dõi các hoạt động đã phát sinh trên tài khoản, chẳng hạn:</p>
+<ul>
+<li><p>Nạp tiền.</p></li>
+<li><p>Rút tiền.</p></li>
+<li><p>Mua cổ phiếu.</p></li>
+<li><p>Bán cổ phiếu.</p></li>
+<li><p>Thu phí giao dịch.</p></li>
+<li><p>Thanh toán các khoản liên quan.</p></li>
+<li><p>Nhận cổ tức bằng tiền.</p></li>
+<li><p>Các khoản thu và chi khác.</p></li>
+</ul>
+<p>Đây là công cụ quan trọng để kiểm tra dòng tiền và đối chiếu các giao dịch. Nhà đầu tư nên có thói quen kiểm tra lịch sử giao dịch định kỳ, đặc biệt khi mới bắt đầu sử dụng tài khoản.</p>
+<h2 id="3-5-10-nop-va-rut-tien-deposit-and-withdrawal">3.5.10. Nộp và rút tiền – Deposit and Withdrawal</h2>
+<p>Chức năng này cho phép nhà đầu tư thực hiện các thao tác:</p>
+<ul>
+<li><p>Nộp tiền từ ngân hàng vào tài khoản chứng khoán.</p></li>
+<li><p>Rút tiền từ tài khoản chứng khoán về ngân hàng.</p></li>
+<li><p>Kiểm tra lịch sử nộp và rút tiền.</p></li>
+<li><p>Theo dõi các khoản tiền đang chờ xử lý.</p></li>
+</ul>
+<p>Không phải toàn bộ số dư tiền hiển thị đều có thể rút ngay lập tức. Một số khoản tiền có thể đang chờ hoàn tất thanh toán hoặc chịu các điều kiện sử dụng nhất định. Ví dụ, sau khi bán cổ phiếu, tiền bán có thể được hiển thị trong tài khoản nhưng thời điểm rút tiền còn phụ thuộc vào chu kỳ thanh toán <strong>T+2</strong> và cơ chế ứng trước tiền bán mà công ty chứng khoán cung cấp (xem Bài 02, mục 2.5.4).</p>
+<div class="bx bx-key"><div class="bx-title">🌱 Ghi nhớ nhanh</div><p>✔ Một lần mở tài khoản tại CTCK gồm cả tài khoản giao dịch (mua bán) và tài khoản lưu ký (ghi nhận sở hữu).</p><p>✔ Mở online qua eKYC mất khoảng 9 bước; không cần nộp tiền ngay.</p><p>✔ Chỉ nộp tiền qua kênh chính thức, từ tài khoản ngân hàng đứng tên bạn.</p><p>✔ Đặt lệnh ≠ khớp lệnh; luôn kiểm tra trạng thái lệnh.</p><p>✔ Sức mua có thể lớn hơn số dư tiền nếu dùng margin – phần chênh lệch là tiền vay.</p></div>
+<div class="bx bx-source"><p>Nguồn tham khảo: Luật Chứng khoán 2019; Thông tư 120/2020/TT-BTC (sửa đổi); Luật Căn cước 2023; tài liệu hướng dẫn hệ thống KRX của SSI, DNSE, Vietcap (loại lệnh, phiên giao dịch); Quy chế giao dịch VNX (Quyết định 22/QĐ-HĐTV ngày 16/3/2026); website VSDC; CFA Institute – <em>Market Organization and Structure</em> (lệnh, sổ lệnh, bid-ask spread) (truy cập 30/11/2026).</p></div><nav class="art-nav" aria-label="Bài khác"><a class="prev" href="../../getting-started/mo-tai-khoan/3-4-chuyen-tien-vao-tai-khoan-chung.html"><small>← Bài trước</small><b>Chuyển tiền vào tài khoản chứng khoán</b></a></nav></article></div></section></main>
+<footer class="mx-footer"><div class="wrap">
+<div class="mx-foot-grid">
+<div><a class="mx-logo" href="../../index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#DCEFE4"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#B9D98C"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#DCEFE4"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<p class="mx-foot-about">Kiến thức, tài liệu học tập và công cụ thực hành về tài chính, đầu tư và quản lý tài chính cá nhân.</p></div>
+<div><h4>Khám phá</h4><ul><li><a href="../../approach.html">Cách tiếp cận</a></li><li><a href="../../resources.html">Kiến thức</a></li><li><a href="../../demo.html">Demo</a></li><li><a href="../../ebooks.html">Tài liệu</a></li><li><a href="../../tools.html">Excel/Sheets</a></li><li><a href="../../prompts.html">Prompt AI</a></li><li><a href="../../about.html">Về chúng tôi</a></li></ul></div>
+<div><h4>Kiến thức</h4><ul><li><a href="../../resources-getting-started.html">Thị trường chứng khoán Việt Nam</a></li><li><a href="../../resources-financial-statements.html">Báo cáo tài chính</a></li><li><a href="../../resources-valuation.html">Định giá đầu tư</a></li><li><a href="../../resources-gold.html">Vàng</a></li></ul></div>
+<div><h4>&nbsp;</h4><ul><li><a href="../../login.html">Đăng nhập</a></li></ul></div>
+</div>
+<div class="mx-foot-bottom"><span class="mx-disclaimer">Nội dung trên Myrax chỉ phục vụ mục đích học tập và nghiên cứu, không phải tư vấn đầu tư hay khuyến nghị mua, bán, nắm giữ bất kỳ tài sản nào.</span><span>© 2026 Myrax · myrax.on.vn</span></div>
+</div></footer>
+<script src="../../assets/search-index.js"></script><script src="../../assets/site.js"></script>
+</body></html>

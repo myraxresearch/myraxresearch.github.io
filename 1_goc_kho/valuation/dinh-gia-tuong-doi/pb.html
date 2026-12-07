@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Price-to-Book Ratio – Hệ số giá trên giá trị sổ sách | Myrax</title>
+<meta name="description" content="P/B – Price-to-Book Ratio – Hệ số giá trên giá trị sổ sách. Phần 04 · Định giá · Định giá tương đối (Relative Valuation). Myrax.">
+<link rel="canonical" href="https://myrax.on.vn/valuation/dinh-gia-tuong-doi/pb.html">
+<link rel="alternate" hreflang="vi" href="../../valuation/dinh-gia-tuong-doi/pb.html">
+<link rel="alternate" hreflang="en" href="../../en/valuation/dinh-gia-tuong-doi/pb.html">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('.article'),{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+</head><body data-root="../../">
+<header class="mx-header"><div class="wrap mx-bar">
+<a class="mx-logo" href="../../index.html" aria-label="Myrax – Trang chủ"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#0B2B26"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#1F6B52"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#0B2B26"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<nav class="mx-nav" aria-label="Menu chính"><ul>
+<li><a class="mx-link" href="../../approach.html">Cách tiếp cận</a></li><li class="mx-dd"><button class="mx-link active" aria-expanded="false" aria-haspopup="true">Kiến thức <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><div class="mx-menu"><div class="mx-menu-head"><span>Kiến thức</span><a href="../../resources.html">Tất cả →</a></div><a class="mx-item stack" href="../../resources-getting-started.html"><span>Thị trường chứng khoán Việt Nam</span><small>Cách thị trường chứng khoán Việt Nam vận hành, cho người mới bắt đầu.</small></a><a class="mx-item stack" href="../../resources-financial-statements.html"><span>Báo cáo tài chính</span><small>Đọc hiểu và phân tích báo cáo tài chính, từ nền tảng đến tỷ số.</small></a><a class="mx-item stack" href="../../resources-valuation.html"><span>Định giá đầu tư</span><small>Các phương pháp định giá và phân tích đầu tư.</small></a><a class="mx-item stack" href="../../resources-gold.html"><span>Vàng</span><small>Thị trường vàng vận hành ra sao và điều gì tác động đến giá vàng.</small></a></div></li><li><a class="mx-link" href="../../demo.html">Demo</a></li><li><a class="mx-link" href="../../ebooks.html">Tài liệu</a></li><li><a class="mx-link" href="../../tools.html">Excel/Sheets</a></li><li><a class="mx-link" href="../../prompts.html">Prompt AI</a></li><li><a class="mx-link" href="../../about.html">Về chúng tôi</a></li>
+</ul></nav>
+<div class="mx-actions">
+<div class="mx-lang" role="group" aria-label="Ngôn ngữ"><a href="../../valuation/dinh-gia-tuong-doi/pb.html" lang="vi" class="on" title="Tiếng Việt">VI</a><a href="../../en/valuation/dinh-gia-tuong-doi/pb.html" lang="en" class="" title="English">EN</a></div>
+<button class="mx-icon-btn" data-search aria-label="Tìm kiếm (phím /)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+<a class="mx-btn mx-btn-ghost" href="../../login.html" aria-label="Đăng nhập"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Đăng nhập</span></a>
+<button class="mx-icon-btn mx-burger" aria-label="Mở menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></div></header>
+<div class="mx-search" id="mx-search" role="dialog" aria-label="Tìm kiếm"><div class="mx-search-box">
+<div class="mx-search-input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Tìm bài viết, chỉ số, tài liệu…" aria-label="Từ khóa"><kbd>Esc</kbd></div>
+<div class="mx-results"></div></div></div>
+<main><section class="pg-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Trang chủ</a><span class="sep">/</span><a href="../../resources.html">Kiến thức</a><span class="sep">/</span><a href="../../resources-valuation.html">Định giá đầu tư</a><span class="sep">/</span><a href="../../valuation/dinh-gia-tuong-doi.html">Định giá tương đối và các hệ số định giá</a><span class="sep">/</span><span>Price-to-Book Ratio – Hệ số giá trên giá trị sổ sách</span></nav><p class="eyebrow">Phần 04 · Định giá · Định giá tương đối (Relative Valuation)</p><h1>P/B – Price-to-Book Ratio – Hệ số giá trên giá trị sổ sách</h1></div></section><section class="pg-section"><div class="wrap art-layout"><aside class="art-toc"><details open><summary>Mục lục</summary><ol><li><a href="#dinh-nghia"><b>1</b><span>Định nghĩa</span></a></li><li><a href="#cong-thuc"><b>2</b><span>Công thức</span></a></li><li><a href="#cach-dien-giai"><b>3</b><span>Cách diễn giải</span></a></li><li><a href="#ung-dung-p-b-trong-dinh-gia-ngan-hang"><b>4</b><span>Ứng dụng P/B trong định giá ngân hàng</span></a></li><li><a href="#moi-quan-he-giua-p-b-va-roe"><b>5</b><span>Mối quan hệ giữa P/B và ROE</span></a></li></ol></details><details open class="sib"><summary>Cùng bài</summary><ol><li><a class="" href="../../valuation/dinh-gia-tuong-doi/pe.html"><b>1</b><span>Price-to-Earnings Ratio – Hệ số giá trên lợi nhuận</span></a></li><li><a class="cur" href="../../valuation/dinh-gia-tuong-doi/pb.html"><b>2</b><span>Price-to-Book Ratio – Hệ số giá trên giá trị sổ sách</span></a></li><li><a class="" href="../../valuation/dinh-gia-tuong-doi/ps.html"><b>3</b><span>Price-to-Sales Ratio – Hệ số giá trên doanh thu</span></a></li><li><a class="" href="../../valuation/dinh-gia-tuong-doi/ev-ebitda.html"><b>4</b><span>Enterprise Value to EBITDA – Hệ số giá trị doanh nghiệp trên EBITDA</span></a></li><li><a class="" href="../../valuation/dinh-gia-tuong-doi/ev-ebit.html"><b>5</b><span>Enterprise Value to EBIT – Hệ số giá trị doanh nghiệp trên EBIT</span></a></li><li><a class="" href="../../valuation/dinh-gia-tuong-doi/dividend-yield.html"><b>6</b><span>Tỷ suất cổ tức</span></a></li><li><a class="" href="../../valuation/dinh-gia-tuong-doi/peg.html"><b>7</b><span>Price/Earnings to Growth – Hệ số P/E trên tăng trưởng lợi nhuận</span></a></li><li><a class="" href="../../valuation/dinh-gia-tuong-doi/other-multiples.html"><b>8</b><span>Các hệ số định giá bổ sung</span></a></li><li><a class="" href="../../valuation/dinh-gia-tuong-doi/trailing-forward.html"><b>9</b><span>Hệ số quá khứ và dự báo</span></a></li></ol></details></aside><article class="article" lang="vi"><p class="art-solo back"><a href="../../valuation/dinh-gia-tuong-doi.html"><span>←</span> Về bài chính: Định giá tương đối và các hệ số định giá</a></p><figure><img alt="" height="653" loading="lazy" src="../../assets/articles/pb/hinh-01.png" width="1500"/></figure>
+<h2 id="dinh-nghia">Định nghĩa</h2>
+<p>P/B so sánh <strong>giá thị trường</strong> của cổ phiếu với <strong>giá trị sổ sách trên mỗi cổ phiếu (BVPS)</strong>, tức là đánh giá mức định giá so với vốn chủ sở hữu ghi nhận trên bảng cân đối kế toán.</p>
+<h2 id="cong-thuc">Công thức</h2>
+<div class="bx bx-formula"><p><span class="math display">\[\text{P/B} = \frac{\text{Market Price per Share}}{\text{Book Value per Share (BVPS)}}\]</span></p><p><span class="math display">\[\text{BVPS} = \frac{\text{Book Value of Equity}}{\text{Shares Outstanding}}\]</span></p></div>
+<ul>
+<li><strong>Book Value of Equity</strong> – vốn chủ sở hữu thuộc cổ đông công ty mẹ (đã <strong>loại trừ</strong> lợi ích cổ đông không kiểm soát) khi tính cho cổ phiếu phổ thông;</li>
+<li><strong>Shares Outstanding</strong> – số cổ phiếu đang lưu hành (không tính cổ phiếu quỹ).</li>
+</ul>
+<div class="bx bx-example"><div class="bx-title">📌 Ví dụ minh họa</div><p>Giá cổ phiếu 30,000 đồng; BVPS 20,000 đồng.</p><p>P/B = 30,000 / 20,000 = <strong>1.5x</strong></p><p>→ Thị trường định giá cổ phiếu bằng 1.5 lần giá trị sổ sách.</p></div>
+<h2 id="cach-dien-giai">Cách diễn giải</h2>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>P/B</strong></th>
+<th><strong>Ý nghĩa</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>&lt; 1x</strong></td>
+<td>Giá thấp hơn giá trị sổ sách</td>
+</tr>
+<tr class="even">
+<td><strong>= 1x</strong></td>
+<td>Giá bằng giá trị sổ sách</td>
+</tr>
+<tr class="odd">
+<td><strong>&gt; 1x</strong></td>
+<td>Giá cao hơn giá trị sổ sách</td>
+</tr>
+</tbody>
+</table></div>
+<p>P/B thấp <strong>không</strong> đồng nghĩa với cơ hội đầu tư. Doanh nghiệp có tài sản kém chất lượng, sinh lời thấp, nợ cao hoặc tài sản bị suy giảm giá trị có thể giao dịch dưới giá trị sổ sách rất lâu. Ngược lại, doanh nghiệp sinh lời cao, dùng vốn hiệu quả có thể được định giá gấp nhiều lần giá trị sổ sách.</p>
+<h2 id="ung-dung-p-b-trong-dinh-gia-ngan-hang">Ứng dụng P/B trong định giá ngân hàng</h2>
+<p>Với ngân hàng, bảng cân đối kế toán là trung tâm của hoạt động kinh doanh: tài sản chủ yếu là các khoản cho vay, tiền gửi tại tổ chức tín dụng khác và tài sản tài chính; vốn chủ sở hữu hỗ trợ hoạt động cho vay và hấp thụ tổn thất tín dụng. Vì vậy, P/B thường được dùng <strong>kết hợp với ROE</strong>: ngân hàng có ROE cao, tài sản chất lượng tốt và kiểm soát rủi ro tín dụng hiệu quả xứng đáng với P/B cao hơn ngân hàng có ROE thấp, nợ xấu cao hoặc trích lập dự phòng chưa đầy đủ.</p>
+<h2 id="moi-quan-he-giua-p-b-va-roe">Mối quan hệ giữa P/B và ROE</h2>
+<p>Theo mô hình lợi nhuận thặng dư (Residual Income Model), <strong>P/B hợp lý</strong> (justified P/B) có thể biểu diễn:</p>
+<div class="bx bx-formula"><p><span class="math display">\[\text{Justified P/B} = \frac{\text{ROE} - g}{r - g}\]</span></p></div>
+<p>Trong đó: <strong>ROE</strong> – tỷ suất sinh lời trên vốn CSH (dài hạn, kỳ vọng); <strong>g</strong> – tốc độ tăng trưởng dài hạn; <strong>r</strong> – chi phí vốn chủ sở hữu (Cost of Equity). Công thức giả định ROE, g, r ổn định dài hạn và <strong>r &gt; g</strong>.</p>
+<div class="bx bx-example"><p>Ngân hàng có ROE bền vững 18%, chi phí vốn CSH 13%, tăng trưởng dài hạn 8%.</p><p>Justified P/B = (18% − 8%) / (13% − 8%) = 10% / 5% = <strong>2.0x</strong></p><p>→ Nếu ROE chỉ bằng chi phí vốn (13%), P/B hợp lý = 1.0x.</p></div>
+<p>Khi <strong>ROE &gt; Cost of Equity</strong>, doanh nghiệp tạo ra lợi nhuận vượt mức sinh lời cổ đông yêu cầu, nên P/B hợp lý cao hơn 1x. Khi <strong>ROE &lt; Cost of Equity</strong>, doanh nghiệp có thể bị định giá thấp hơn giá trị sổ sách. ROE cao chỉ thực sự hỗ trợ P/B cao khi có thể <strong>duy trì trong dài hạn</strong>.</p>
+<div class="bx bx-key"><div class="bx-title">🌱 Ghi nhớ nhanh</div><p>✔ P/B = Giá / BVPS</p><p>✔ Justified P/B = (ROE − g) / (r − g): ROE &gt; chi phí vốn ⇒ P/B &gt; 1.</p><p>✔ Hệ số chủ lực khi định giá ngân hàng, bảo hiểm, công ty chứng khoán.</p></div>
+<div class="bx bx-source"><p>Nguồn tham khảo: CFA Institute – <em>Equity Valuation: Market-Based Valuation</em>, <em>Residual Income Valuation</em>; Corporate Finance Institute (CFI) – <em>Price to Book Ratio</em>.</p></div><nav class="art-nav" aria-label="Bài khác"><a class="prev" href="../../valuation/dinh-gia-tuong-doi/pe.html"><small>← Bài trước</small><b>Price-to-Earnings Ratio – Hệ số giá trên lợi nhuận</b></a><a class="next" href="../../valuation/dinh-gia-tuong-doi/ps.html"><small>Bài tiếp →</small><b>Price-to-Sales Ratio – Hệ số giá trên doanh thu</b></a></nav></article></div></section></main>
+<footer class="mx-footer"><div class="wrap">
+<div class="mx-foot-grid">
+<div><a class="mx-logo" href="../../index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#DCEFE4"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#B9D98C"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#DCEFE4"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<p class="mx-foot-about">Kiến thức, tài liệu học tập và công cụ thực hành về tài chính, đầu tư và quản lý tài chính cá nhân.</p></div>
+<div><h4>Khám phá</h4><ul><li><a href="../../approach.html">Cách tiếp cận</a></li><li><a href="../../resources.html">Kiến thức</a></li><li><a href="../../demo.html">Demo</a></li><li><a href="../../ebooks.html">Tài liệu</a></li><li><a href="../../tools.html">Excel/Sheets</a></li><li><a href="../../prompts.html">Prompt AI</a></li><li><a href="../../about.html">Về chúng tôi</a></li></ul></div>
+<div><h4>Kiến thức</h4><ul><li><a href="../../resources-getting-started.html">Thị trường chứng khoán Việt Nam</a></li><li><a href="../../resources-financial-statements.html">Báo cáo tài chính</a></li><li><a href="../../resources-valuation.html">Định giá đầu tư</a></li><li><a href="../../resources-gold.html">Vàng</a></li></ul></div>
+<div><h4>&nbsp;</h4><ul><li><a href="../../login.html">Đăng nhập</a></li></ul></div>
+</div>
+<div class="mx-foot-bottom"><span class="mx-disclaimer">Nội dung trên Myrax chỉ phục vụ mục đích học tập và nghiên cứu, không phải tư vấn đầu tư hay khuyến nghị mua, bán, nắm giữ bất kỳ tài sản nào.</span><span>© 2026 Myrax · myrax.on.vn</span></div>
+</div></footer>
+<script src="../../assets/search-index.js"></script><script src="../../assets/site.js"></script>
+</body></html>

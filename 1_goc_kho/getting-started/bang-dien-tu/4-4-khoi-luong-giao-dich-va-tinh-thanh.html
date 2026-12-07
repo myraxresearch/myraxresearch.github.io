@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khối lượng giao dịch và tính thanh khoản | Myrax</title>
+<meta name="description" content="Khối lượng giao dịch và tính thanh khoản. Phần 00 · Bắt đầu · Bài 4.4 · Understanding volume and liquidity. Myrax.">
+<link rel="canonical" href="https://myrax.on.vn/getting-started/bang-dien-tu/4-4-khoi-luong-giao-dich-va-tinh-thanh.html">
+<link rel="alternate" hreflang="vi" href="../../getting-started/bang-dien-tu/4-4-khoi-luong-giao-dich-va-tinh-thanh.html">
+<link rel="alternate" hreflang="en" href="../../en/getting-started/bang-dien-tu/4-4-khoi-luong-giao-dich-va-tinh-thanh.html">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('.article'),{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+</head><body data-root="../../">
+<header class="mx-header"><div class="wrap mx-bar">
+<a class="mx-logo" href="../../index.html" aria-label="Myrax – Trang chủ"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#0B2B26"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#1F6B52"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#0B2B26"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<nav class="mx-nav" aria-label="Menu chính"><ul>
+<li><a class="mx-link" href="../../approach.html">Cách tiếp cận</a></li><li class="mx-dd"><button class="mx-link active" aria-expanded="false" aria-haspopup="true">Kiến thức <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><div class="mx-menu"><div class="mx-menu-head"><span>Kiến thức</span><a href="../../resources.html">Tất cả →</a></div><a class="mx-item stack" href="../../resources-getting-started.html"><span>Thị trường chứng khoán Việt Nam</span><small>Cách thị trường chứng khoán Việt Nam vận hành, cho người mới bắt đầu.</small></a><a class="mx-item stack" href="../../resources-financial-statements.html"><span>Báo cáo tài chính</span><small>Đọc hiểu và phân tích báo cáo tài chính, từ nền tảng đến tỷ số.</small></a><a class="mx-item stack" href="../../resources-valuation.html"><span>Định giá đầu tư</span><small>Các phương pháp định giá và phân tích đầu tư.</small></a><a class="mx-item stack" href="../../resources-gold.html"><span>Vàng</span><small>Thị trường vàng vận hành ra sao và điều gì tác động đến giá vàng.</small></a></div></li><li><a class="mx-link" href="../../demo.html">Demo</a></li><li><a class="mx-link" href="../../ebooks.html">Tài liệu</a></li><li><a class="mx-link" href="../../tools.html">Excel/Sheets</a></li><li><a class="mx-link" href="../../prompts.html">Prompt AI</a></li><li><a class="mx-link" href="../../about.html">Về chúng tôi</a></li>
+</ul></nav>
+<div class="mx-actions">
+<div class="mx-lang" role="group" aria-label="Ngôn ngữ"><a href="../../getting-started/bang-dien-tu/4-4-khoi-luong-giao-dich-va-tinh-thanh.html" lang="vi" class="on" title="Tiếng Việt">VI</a><a href="../../en/getting-started/bang-dien-tu/4-4-khoi-luong-giao-dich-va-tinh-thanh.html" lang="en" class="" title="English">EN</a></div>
+<button class="mx-icon-btn" data-search aria-label="Tìm kiếm (phím /)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+<a class="mx-btn mx-btn-ghost" href="../../login.html" aria-label="Đăng nhập"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Đăng nhập</span></a>
+<button class="mx-icon-btn mx-burger" aria-label="Mở menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></div></header>
+<div class="mx-search" id="mx-search" role="dialog" aria-label="Tìm kiếm"><div class="mx-search-box">
+<div class="mx-search-input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Tìm bài viết, chỉ số, tài liệu…" aria-label="Từ khóa"><kbd>Esc</kbd></div>
+<div class="mx-results"></div></div></div>
+<main><section class="pg-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Trang chủ</a><span class="sep">/</span><a href="../../resources.html">Kiến thức</a><span class="sep">/</span><a href="../../resources-getting-started.html">Thị trường chứng khoán Việt Nam</a><span class="sep">/</span><a href="../../getting-started/bang-dien-tu.html">Đọc thông tin trên bảng điện tử</a><span class="sep">/</span><span>Khối lượng giao dịch và tính thanh khoản</span></nav><p class="eyebrow">Phần 00 · Bắt đầu · Bài 4.4 · Understanding volume and liquidity</p><h1>Khối lượng giao dịch và tính thanh khoản</h1></div></section><section class="pg-section"><div class="wrap art-layout"><aside class="art-toc"><details open><summary>Mục lục</summary><ol><li><a href="#4-4-1-khoi-luong-giao-dich-trading-volume"><b>1</b><span>4.4.1. Khối lượng giao dịch – Trading Volume</span></a></li><li><a href="#4-4-2-khoi-luong-dat-mua-bid-volume"><b>2</b><span>4.4.2. Khối lượng đặt mua – Bid Volume</span></a></li><li><a href="#4-4-3-khoi-luong-dat-ban-ask-volume"><b>3</b><span>4.4.3. Khối lượng đặt bán – Ask Volume</span></a></li><li><a href="#4-4-4-khoi-luong-da-khop-matched-volume"><b>4</b><span>4.4.4. Khối lượng đã khớp – Matched Volume</span></a></li><li><a href="#4-4-5-khoi-luong-giao-dich-trung-binh-average-trading-volume"><b>5</b><span>4.4.5. Khối lượng giao dịch trung bình – Average Trading Volume</span></a></li><li><a href="#4-4-6-gia-tri-giao-dich-trading-value"><b>6</b><span>4.4.6. Giá trị giao dịch – Trading Value</span></a></li><li><a href="#4-4-7-thanh-khoan-liquidity"><b>7</b><span>4.4.7. Thanh khoản – Liquidity</span></a></li></ol></details><details open class="sib"><summary>Cùng bài</summary><ol><li><a class="" href="../../getting-started/bang-dien-tu/4-1-thong-tin-bao-gia-co-phieu.html"><b>1</b><span>Thông tin báo giá cổ phiếu</span></a></li><li><a class="" href="../../getting-started/bang-dien-tu/4-2-gia-dat-mua-va-gia-dat-ban.html"><b>2</b><span>Giá đặt mua và giá đặt bán</span></a></li><li><a class="" href="../../getting-started/bang-dien-tu/4-3-khoang-chenh-lech-gia-mua-ban.html"><b>3</b><span>Khoảng chênh lệch giá mua</span></a></li><li><a class="cur" href="../../getting-started/bang-dien-tu/4-4-khoi-luong-giao-dich-va-tinh-thanh.html"><b>4</b><span>Khối lượng giao dịch và tính thanh khoản</span></a></li><li><a class="" href="../../getting-started/bang-dien-tu/4-5-nhung-thong-tin-khac-tren-bang.html"><b>5</b><span>Những thông tin khác trên bảng điện</span></a></li><li><a class="" href="../../getting-started/bang-dien-tu/4-6-doc-va-hieu-so-lenh.html"><b>6</b><span>Đọc và hiểu sổ lệnh</span></a></li><li><a class="" href="../../getting-started/bang-dien-tu/4-7-nhung-sai-lam-thuong-gap-khi-doc.html"><b>7</b><span>Những sai lầm thường gặp khi đọc bảng điện</span></a></li></ol></details></aside><article class="article" lang="vi"><p class="art-solo back"><a href="../../getting-started/bang-dien-tu.html"><span>←</span> Về bài chính: Đọc thông tin trên bảng điện tử</a></p><figure><img alt="" height="679" loading="lazy" src="../../assets/articles/4-4-khoi-luong-giao-dich-va-tinh-thanh/hinh-01.png" width="1490"/></figure>
+<h2 id="4-4-1-khoi-luong-giao-dich-trading-volume">4.4.1. Khối lượng giao dịch – Trading Volume</h2>
+<p>Trading Volume là tổng số lượng cổ phiếu đã được giao dịch trong một khoảng thời gian nhất định. Trên bảng giá trong phiên, Trading Volume thường thể hiện tổng khối lượng đã được khớp từ đầu phiên đến thời điểm quan sát.</p>
+<p><strong>Ví dụ:</strong> Cổ phiếu ABC có Trading Volume là 125,000 cổ phiếu. Điều này có nghĩa tổng khối lượng giao dịch đã được khớp của cổ phiếu ABC trong phiên, tính đến thời điểm quan sát, là 125,000 cổ phiếu theo cách thống kê của bảng giá. Đây là khối lượng giao dịch thực tế, không phải khối lượng đang chờ mua hoặc bán.</p>
+<h2 id="4-4-2-khoi-luong-dat-mua-bid-volume">4.4.2. Khối lượng đặt mua – Bid Volume</h2>
+<p>Bid Volume là tổng hoặc khối lượng đặt mua tại một mức giá cụ thể, tùy cột hiển thị.</p>
+<p>Ví dụ: Có 20,000 cổ phiếu đang chờ mua tại mức giá 50,100 đồng. Số lượng này chưa được giao dịch. Nó chỉ thể hiện nhu cầu mua đang chờ trên sổ lệnh.</p>
+<h2 id="4-4-3-khoi-luong-dat-ban-ask-volume">4.4.3. Khối lượng đặt bán – Ask Volume</h2>
+<p>Ask Volume là tổng hoặc khối lượng đặt bán tại một mức giá cụ thể.</p>
+<p>Ví dụ: Có 12,000 cổ phiếu đang chờ bán tại mức giá 50,200 đồng. Đây cũng chưa phải khối lượng đã giao dịch.</p>
+<h2 id="4-4-4-khoi-luong-da-khop-matched-volume">4.4.4. Khối lượng đã khớp – Matched Volume</h2>
+<p>Matched Volume là số lượng cổ phiếu đã được khớp giữa bên mua và bên bán.</p>
+<p>Ví dụ: Một nhà đầu tư đặt mua 1,000 cổ phiếu ABC. Một nhà đầu tư khác đặt bán 600 cổ phiếu ở mức giá phù hợp. Hệ thống có thể khớp 600 cổ phiếu, trong khi 400 cổ phiếu còn lại tiếp tục chờ.</p>
+<p>Trong trường hợp này:</p>
+<ul>
+<li><p>Khối lượng đặt mua ban đầu: 1,000 cổ phiếu.</p></li>
+<li><p>Khối lượng đã khớp: 600 cổ phiếu.</p></li>
+<li><p>Khối lượng còn lại: 400 cổ phiếu.</p></li>
+</ul>
+<h2 id="4-4-5-khoi-luong-giao-dich-trung-binh-average-trading-volume">4.4.5. Khối lượng giao dịch trung bình – Average Trading Volume</h2>
+<p>Average Trading Volume là khối lượng giao dịch trung bình của một cổ phiếu trong một khoảng thời gian nhất định.</p>
+<div class="bx bx-formula"><p><span class="math display">\[\text{Average Volume}_{n} = \frac{\sum_{t = 1}^{n}\text{Volume}_{t}}{n}\]</span></p></div>
+<div class="bx bx-example"><p>Khối lượng 5 phiên gần nhất: 100,000; 120,000; 80,000; 150,000; 50,000.</p><p>KL trung bình 5 phiên = (100,000 + 120,000 + 80,000 + 150,000 + 50,000) / 5 = 500,000 / 5 = <strong>100,000 cổ phiếu/phiên</strong></p></div>
+<p>Nhà đầu tư có thể sử dụng chỉ tiêu này để đánh giá mức độ hoạt động giao dịch của cổ phiếu so với các phiên trước.</p>
+<h2 id="4-4-6-gia-tri-giao-dich-trading-value">4.4.6. Giá trị giao dịch – Trading Value</h2>
+<p>Trading Value là tổng giá trị tiền của các giao dịch đã được khớp.</p>
+<p><strong>Ví dụ:</strong> Một cổ phiếu có hai giao dịch (Trading Value = Σ giá khớp × khối lượng):</p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 29%"/>
+<col style="width: 34%"/>
+<col style="width: 36%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Giá khớp</strong></th>
+<th><strong>Khối lượng</strong></th>
+<th><strong>Giá trị</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>50,000</td>
+<td>1,000</td>
+<td>50,000,000</td>
+</tr>
+<tr class="even">
+<td>50,200</td>
+<td>2,000</td>
+<td>100,400,000</td>
+</tr>
+<tr class="odd">
+<td>Tổng</td>
+<td>3,000</td>
+<td>150,400,000</td>
+</tr>
+</tbody>
+</table></div>
+<p>Trading Value là <strong>150.4 triệu đồng</strong>. Trading Value giúp nhà đầu tư đánh giá quy mô dòng tiền giao dịch, thay vì chỉ nhìn vào số lượng cổ phiếu.</p>
+<p>Ví dụ, 100,000 cổ phiếu được giao dịch ở mức giá 10,000 đồng có giá trị 1 tỷ đồng; trong khi 100,000 cổ phiếu được giao dịch ở mức 100,000 đồng có giá trị 10 tỷ đồng. Vì vậy, khi đánh giá thanh khoản, nên xem xét cả Trading Volume và Trading Value.</p>
+<h2 id="4-4-7-thanh-khoan-liquidity">4.4.7. Thanh khoản – Liquidity</h2>
+<p>Liquidity (Thanh khoản) là khả năng mua hoặc bán một tài sản nhanh chóng với khối lượng mong muốn mà không phải chấp nhận mức thay đổi giá quá lớn. Trong thị trường chứng khoán, một cổ phiếu có thanh khoản tốt thường có:</p>
+<ul>
+<li><p>Khối lượng giao dịch tương đối lớn.</p></li>
+<li><p>Giá trị giao dịch tương đối cao.</p></li>
+<li><p>Nhiều lệnh mua và bán đang chờ.</p></li>
+<li><p>Bid-Ask Spread tương đối nhỏ.</p></li>
+<li><p>Khả năng thực hiện giao dịch với khối lượng đáng kể mà ít ảnh hưởng đến giá.</p></li>
+</ul>
+<p>Ngược lại, cổ phiếu thanh khoản thấp có thể gặp tình trạng ít giao dịch, sổ lệnh mỏng và Spread lớn. <strong>Ví dụ so sánh</strong> (số liệu giả định):</p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 35%"/>
+<col style="width: 27%"/>
+<col style="width: 37%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Chỉ tiêu</strong></th>
+<th><strong>Cổ phiếu ABC</strong></th>
+<th><strong>Cổ phiếu XYZ</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>KL giao dịch bình quân/phiên</td>
+<td>2,000,000</td>
+<td>5,000</td>
+</tr>
+<tr class="even">
+<td>Giá trị giao dịch bình quân/phiên</td>
+<td>≈ 100 tỷ đồng</td>
+<td>≈ 250 triệu đồng</td>
+</tr>
+<tr class="odd">
+<td>Bid-Ask Spread</td>
+<td>100 đồng (0.20%)</td>
+<td>2,000 đồng (4.00%)</td>
+</tr>
+<tr class="even">
+<td>Bán 50,000 cổ phiếu</td>
+<td>Dễ khớp, ít ảnh hưởng giá</td>
+<td>Cần nhiều phiên, có thể phải hạ giá</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nhà đầu tư cần đặc biệt chú ý thanh khoản khi lựa chọn cổ phiếu. Một cổ phiếu có thể có kết quả kinh doanh tốt và mức định giá hấp dẫn, nhưng nếu thanh khoản quá thấp, nhà đầu tư có thể gặp khó khăn khi muốn bán ra.</p>
+<div class="bx bx-source"><p>Nguồn tham khảo: Quy chế giao dịch VNX (Quyết định 22/QĐ-HĐTV ngày 16/3/2026); Thông tư 139/2025/TT-BTC; tài liệu hệ thống KRX của SSI, DNSE, Vietcap, KIS VN, ACBS (loại lệnh, sửa lệnh, phiên giao dịch); Nghị định 155/2020/NĐ-CP; CFA Institute – <em>Market Organization and Structure</em> (order book, bid-ask spread, order precedence); CFI – <em>Bid-Ask Spread</em>, <em>Liquidity</em> (truy cập 30/11/2026).</p></div><nav class="art-nav" aria-label="Bài khác"><a class="prev" href="../../getting-started/bang-dien-tu/4-3-khoang-chenh-lech-gia-mua-ban.html"><small>← Bài trước</small><b>Khoảng chênh lệch giá mua</b></a><a class="next" href="../../getting-started/bang-dien-tu/4-5-nhung-thong-tin-khac-tren-bang.html"><small>Bài tiếp →</small><b>Những thông tin khác trên bảng điện</b></a></nav></article></div></section></main>
+<footer class="mx-footer"><div class="wrap">
+<div class="mx-foot-grid">
+<div><a class="mx-logo" href="../../index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#DCEFE4"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#B9D98C"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#DCEFE4"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<p class="mx-foot-about">Kiến thức, tài liệu học tập và công cụ thực hành về tài chính, đầu tư và quản lý tài chính cá nhân.</p></div>
+<div><h4>Khám phá</h4><ul><li><a href="../../approach.html">Cách tiếp cận</a></li><li><a href="../../resources.html">Kiến thức</a></li><li><a href="../../demo.html">Demo</a></li><li><a href="../../ebooks.html">Tài liệu</a></li><li><a href="../../tools.html">Excel/Sheets</a></li><li><a href="../../prompts.html">Prompt AI</a></li><li><a href="../../about.html">Về chúng tôi</a></li></ul></div>
+<div><h4>Kiến thức</h4><ul><li><a href="../../resources-getting-started.html">Thị trường chứng khoán Việt Nam</a></li><li><a href="../../resources-financial-statements.html">Báo cáo tài chính</a></li><li><a href="../../resources-valuation.html">Định giá đầu tư</a></li><li><a href="../../resources-gold.html">Vàng</a></li></ul></div>
+<div><h4>&nbsp;</h4><ul><li><a href="../../login.html">Đăng nhập</a></li></ul></div>
+</div>
+<div class="mx-foot-bottom"><span class="mx-disclaimer">Nội dung trên Myrax chỉ phục vụ mục đích học tập và nghiên cứu, không phải tư vấn đầu tư hay khuyến nghị mua, bán, nắm giữ bất kỳ tài sản nào.</span><span>© 2026 Myrax · myrax.on.vn</span></div>
+</div></footer>
+<script src="../../assets/search-index.js"></script><script src="../../assets/site.js"></script>
+</body></html>

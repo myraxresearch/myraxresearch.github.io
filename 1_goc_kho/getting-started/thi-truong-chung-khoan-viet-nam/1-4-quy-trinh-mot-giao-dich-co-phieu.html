@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quy trình một giao dịch cổ phiếu | Myrax</title>
+<meta name="description" content="Quy trình một giao dịch cổ phiếu. Phần 00 · Bắt đầu · Bài 1.4 · How a stock transaction takes place. Myrax.">
+<link rel="canonical" href="https://myrax.on.vn/getting-started/thi-truong-chung-khoan-viet-nam/1-4-quy-trinh-mot-giao-dich-co-phieu.html">
+<link rel="alternate" hreflang="vi" href="../../getting-started/thi-truong-chung-khoan-viet-nam/1-4-quy-trinh-mot-giao-dich-co-phieu.html">
+<link rel="alternate" hreflang="en" href="../../en/getting-started/thi-truong-chung-khoan-viet-nam/1-4-quy-trinh-mot-giao-dich-co-phieu.html">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('.article'),{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+</head><body data-root="../../">
+<header class="mx-header"><div class="wrap mx-bar">
+<a class="mx-logo" href="../../index.html" aria-label="Myrax – Trang chủ"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#0B2B26"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#1F6B52"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#0B2B26"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<nav class="mx-nav" aria-label="Menu chính"><ul>
+<li><a class="mx-link" href="../../approach.html">Cách tiếp cận</a></li><li class="mx-dd"><button class="mx-link active" aria-expanded="false" aria-haspopup="true">Kiến thức <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><div class="mx-menu"><div class="mx-menu-head"><span>Kiến thức</span><a href="../../resources.html">Tất cả →</a></div><a class="mx-item stack" href="../../resources-getting-started.html"><span>Thị trường chứng khoán Việt Nam</span><small>Cách thị trường chứng khoán Việt Nam vận hành, cho người mới bắt đầu.</small></a><a class="mx-item stack" href="../../resources-financial-statements.html"><span>Báo cáo tài chính</span><small>Đọc hiểu và phân tích báo cáo tài chính, từ nền tảng đến tỷ số.</small></a><a class="mx-item stack" href="../../resources-valuation.html"><span>Định giá đầu tư</span><small>Các phương pháp định giá và phân tích đầu tư.</small></a><a class="mx-item stack" href="../../resources-gold.html"><span>Vàng</span><small>Thị trường vàng vận hành ra sao và điều gì tác động đến giá vàng.</small></a></div></li><li><a class="mx-link" href="../../demo.html">Demo</a></li><li><a class="mx-link" href="../../ebooks.html">Tài liệu</a></li><li><a class="mx-link" href="../../tools.html">Excel/Sheets</a></li><li><a class="mx-link" href="../../prompts.html">Prompt AI</a></li><li><a class="mx-link" href="../../about.html">Về chúng tôi</a></li>
+</ul></nav>
+<div class="mx-actions">
+<div class="mx-lang" role="group" aria-label="Ngôn ngữ"><a href="../../getting-started/thi-truong-chung-khoan-viet-nam/1-4-quy-trinh-mot-giao-dich-co-phieu.html" lang="vi" class="on" title="Tiếng Việt">VI</a><a href="../../en/getting-started/thi-truong-chung-khoan-viet-nam/1-4-quy-trinh-mot-giao-dich-co-phieu.html" lang="en" class="" title="English">EN</a></div>
+<button class="mx-icon-btn" data-search aria-label="Tìm kiếm (phím /)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+<a class="mx-btn mx-btn-ghost" href="../../login.html" aria-label="Đăng nhập"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Đăng nhập</span></a>
+<button class="mx-icon-btn mx-burger" aria-label="Mở menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></div></header>
+<div class="mx-search" id="mx-search" role="dialog" aria-label="Tìm kiếm"><div class="mx-search-box">
+<div class="mx-search-input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Tìm bài viết, chỉ số, tài liệu…" aria-label="Từ khóa"><kbd>Esc</kbd></div>
+<div class="mx-results"></div></div></div>
+<main><section class="pg-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Trang chủ</a><span class="sep">/</span><a href="../../resources.html">Kiến thức</a><span class="sep">/</span><a href="../../resources-getting-started.html">Thị trường chứng khoán Việt Nam</a><span class="sep">/</span><a href="../../getting-started/thi-truong-chung-khoan-viet-nam.html">Hiểu về thị trường chứng khoán Việt Nam</a><span class="sep">/</span><span>Quy trình một giao dịch cổ phiếu</span></nav><p class="eyebrow">Phần 00 · Bắt đầu · Bài 1.4 · How a stock transaction takes place</p><h1>Quy trình một giao dịch cổ phiếu</h1></div></section><section class="pg-section"><div class="wrap art-layout"><aside class="art-toc"><details open><summary>Mục lục</summary><ol><li><a href="#1-4-1-the-trading-process-quy-trinh-giao-dich-tong-quan"><b>1</b><span>1.4.1. The Trading Process – Quy trình giao dịch tổng quan</span></a></li><li><a href="#1-4-2-buoc-1-mo-tai-khoan-giao-dich-chung-khoan-opening-a-securities-trading-acc"><b>2</b><span>1.4.2. Bước 1 – Mở tài khoản giao dịch chứng khoán (Opening a Securities Trading Account)</span></a></li><li><a href="#1-4-3-buoc-2-chuyen-tien-vao-tai-khoan-giao-dich-depositing-money-into-the-accou"><b>3</b><span>1.4.3. Bước 2 – Chuyển tiền vào tài khoản giao dịch (Depositing Money into the Account)</span></a></li><li><a href="#1-4-4-buoc-3-dat-lenh-mua-hoac-ban-placing-a-buy-or-sell-order"><b>4</b><span>1.4.4. Bước 3 – Đặt lệnh mua hoặc bán (Placing a Buy or Sell Order)</span></a></li><li><a href="#1-4-5-buoc-4-cong-ty-chung-khoan-gui-lenh-den-so-giao-dich-chung-khoan-the-broke"><b>5</b><span>1.4.5. Bước 4 – Công ty chứng khoán gửi lệnh đến Sở giao dịch chứng khoán (The Broker Sends the Order to the Exchange)</span></a></li><li><a href="#1-4-6-buoc-5-khop-lenh-order-matching"><b>6</b><span>1.4.6. Bước 5 – Khớp lệnh (Order Matching)</span></a></li><li><a href="#1-4-7-buoc-6-xac-nhan-giao-dich-trade-confirmation"><b>7</b><span>1.4.7. Bước 6 – Xác nhận giao dịch (Trade Confirmation)</span></a></li><li><a href="#1-4-8-buoc-7-bu-tru-va-thanh-toan-clearing-and-settlement"><b>8</b><span>1.4.8. Bước 7 – Bù trừ và thanh toán (Clearing and Settlement)</span></a></li></ol></details><details open class="sib"><summary>Cùng bài</summary><ol><li><a class="" href="../../getting-started/thi-truong-chung-khoan-viet-nam/1-1-thi-truong-chung-khoan-la-gi.html"><b>1</b><span>Thị trường chứng khoán là gì?</span></a></li><li><a class="" href="../../getting-started/thi-truong-chung-khoan-viet-nam/1-2-cac-thi-truong-giao-dich-co-phieu.html"><b>2</b><span>Các thị trường giao dịch cổ phiếu tại Việt Nam</span></a></li><li><a class="" href="../../getting-started/thi-truong-chung-khoan-viet-nam/1-3-cac-to-chuc-tham-gia-thi-truong.html"><b>3</b><span>Các tổ chức tham gia thị trường chứng khoán</span></a></li><li><a class="cur" href="../../getting-started/thi-truong-chung-khoan-viet-nam/1-4-quy-trinh-mot-giao-dich-co-phieu.html"><b>4</b><span>Quy trình một giao dịch cổ phiếu</span></a></li></ol></details></aside><article class="article" lang="vi"><p class="art-solo back"><a href="../../getting-started/thi-truong-chung-khoan-viet-nam.html"><span>←</span> Về bài chính: Hiểu về thị trường chứng khoán Việt Nam</a></p><figure><img alt="" height="679" loading="lazy" src="../../assets/articles/1-4-quy-trinh-mot-giao-dich-co-phieu/hinh-01.png" width="1490"/></figure>
+<p>Sau khi hiểu các tổ chức tham gia thị trường, chúng ta có thể xem xét toàn bộ quy trình của một giao dịch cổ phiếu thông thường. Giả sử bạn muốn mua 1,000 cổ phiếu FPT trên HOSE thông qua tài khoản tại một công ty chứng khoán. Giao dịch này không chỉ bao gồm thao tác nhấn nút Buy trên điện thoại. Phía sau đó là một quy trình tiếp nhận lệnh, khớp lệnh, bù trừ và thanh toán.</p>
+<h2 id="1-4-1-the-trading-process-quy-trinh-giao-dich-tong-quan">1.4.1. The Trading Process – Quy trình giao dịch tổng quan</h2>
+<p>1. Nhà đầu tư – Investor: Mở tài khoản, nộp tiền và quyết định mua hoặc bán cổ phiếu</p>
+<p>2. Công ty chứng khoán – Securities Company: Tiếp nhận lệnh, kiểm tra điều kiện và chuyển lệnh vào hệ thống giao dịch</p>
+<p>3. Sở giao dịch chứng khoán – Stock Exchange: Xử lý và khớp lệnh mua với lệnh bán phù hợp</p>
+<p>4. VSDC và Ngân hàng lưu ký – VSDC and Settlement Bank: Bù trừ nghĩa vụ và thực hiện thanh toán tiền, chứng khoán</p>
+<p>5. Tài khoản của nhà đầu tư – Investor's Account: Tiền và cổ phiếu được ghi nhận theo kết quả thanh toán</p>
+<figure><img alt="Sơ đồ khái quát quy trình một giao dịch cổ phiếu trên thị trường tập trung" height="496" loading="lazy" src="../../assets/articles/1-4-quy-trinh-mot-giao-dich-co-phieu/hinh-02.png" width="1500"/><figcaption>Sơ đồ khái quát quy trình một giao dịch cổ phiếu trên thị trường tập trung</figcaption></figure>
+<p class="caption">Sơ đồ khái quát quy trình một giao dịch cổ phiếu trên thị trường tập trung</p>
+<h2 id="1-4-2-buoc-1-mo-tai-khoan-giao-dich-chung-khoan-opening-a-securities-trading-acc">1.4.2. Bước 1 – Mở tài khoản giao dịch chứng khoán (Opening a Securities Trading Account)</h2>
+<p>Nhà đầu tư cần mở tài khoản giao dịch tại một công ty chứng khoán được cấp phép. Thông tin tài khoản thường bao gồm:</p>
+<ul>
+<li><p>Thông tin định danh cá nhân.</p></li>
+<li><p>Số tài khoản chứng khoán.</p></li>
+<li><p>Thông tin công ty chứng khoán.</p></li>
+<li><p>Thông tin tài khoản tiền và phương thức nộp/rút tiền.</p></li>
+<li><p>Các thỏa thuận và dịch vụ được đăng ký.</p></li>
+</ul>
+<p>Một nhà đầu tư có thể mở tài khoản tại nhiều công ty chứng khoán khác nhau theo quy định và điều kiện áp dụng. Ví dụ: Bạn có thể có: Một tài khoản tại SSI, một tài khoản tại TCBS, một tài khoản tại VPS. Mỗi tài khoản có thông tin đăng nhập, số dư và lịch sử giao dịch riêng.</p>
+<h2 id="1-4-3-buoc-2-chuyen-tien-vao-tai-khoan-giao-dich-depositing-money-into-the-accou">1.4.3. Bước 2 – Chuyển tiền vào tài khoản giao dịch (Depositing Money into the Account)</h2>
+<p>Trước khi mua cổ phiếu, nhà đầu tư cần có đủ tiền để thực hiện lệnh, trừ các trường hợp được phép sử dụng dịch vụ cho vay ký quỹ hoặc cơ chế khác theo quy định.</p>
+<p>Ví dụ: Bạn muốn mua 1,000 cổ phiếu ABC với giá 50,000 VND/cổ phiếu. Giá trị giao dịch dự kiến: 1,000 × 50,000 = 50,000,000 VND. Ngoài số tiền mua cổ phiếu, bạn còn cần tính đến phí giao dịch và các khoản phí liên quan nếu có. Do đó, số tiền cần chuẩn bị có thể cao hơn 50 triệu VND. Sau khi chuyển tiền, bạn cần kiểm tra số dư trên ứng dụng của công ty chứng khoán trước khi đặt lệnh.</p>
+<h2 id="1-4-4-buoc-3-dat-lenh-mua-hoac-ban-placing-a-buy-or-sell-order">1.4.4. Bước 3 – Đặt lệnh mua hoặc bán (Placing a Buy or Sell Order)</h2>
+<p>Nhà đầu tư sử dụng ứng dụng hoặc nền tảng giao dịch của công ty chứng khoán để đặt lệnh. Một lệnh mua cổ phiếu thường có các thông tin:</p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 47%"/>
+<col style="width: 52%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Thành phần</strong></th>
+<th><strong>Ví dụ</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Stock Ticker</td>
+<td>ABC</td>
+</tr>
+<tr class="even">
+<td>Order Type</td>
+<td>LO</td>
+</tr>
+<tr class="odd">
+<td>Side</td>
+<td>Buy</td>
+</tr>
+<tr class="even">
+<td>Price</td>
+<td>50,000 VND</td>
+</tr>
+<tr class="odd">
+<td>Quantity</td>
+<td>1,000 cổ phiếu</td>
+</tr>
+</tbody>
+</table></div>
+<p>Lệnh bán cũng có cấu trúc tương tự, nhưng nhà đầu tư lựa chọn Sell thay vì Buy. Sau khi nhập thông tin, nhà đầu tư xác nhận lệnh trên ứng dụng. Lưu ý: Việc gửi lệnh thành công không có nghĩa giao dịch đã được thực hiện. Lệnh cần được hệ thống chấp nhận và có lệnh đối ứng phù hợp để được khớp.</p>
+<h2 id="1-4-5-buoc-4-cong-ty-chung-khoan-gui-lenh-den-so-giao-dich-chung-khoan-the-broke">1.4.5. Bước 4 – Công ty chứng khoán gửi lệnh đến Sở giao dịch chứng khoán (The Broker Sends the Order to the Exchange)</h2>
+<p>Sau khi nhận lệnh, công ty chứng khoán thực hiện các bước kiểm tra theo quy trình và quy định áp dụng, chẳng hạn: Kiểm tra tài khoản có hoạt động bình thường hay không, kiểm tra số dư tiền đối với lệnh mua, kiểm tra số lượng chứng khoán có thể bán đối với lệnh bán, kiểm tra thông tin lệnh và các điều kiện giao dịch, và chuyển lệnh đến hệ thống giao dịch của sở giao dịch tương ứng. Nếu lệnh không đáp ứng điều kiện, lệnh có thể bị từ chối (Rejected Order). Nếu lệnh hợp lệ, lệnh sẽ được đưa vào hệ thống giao dịch để chờ xử lý.</p>
+<h2 id="1-4-6-buoc-5-khop-lenh-order-matching">1.4.6. Bước 5 – Khớp lệnh (Order Matching)</h2>
+<p>Đây là bước quan trọng nhất trong quá trình mua bán cổ phiếu. Hệ thống giao dịch tìm kiếm lệnh mua và lệnh bán phù hợp để thực hiện khớp lệnh.</p>
+<p>Ví dụ: Bạn đặt lệnh mua 1,000 cổ phiếu với giá giới hạn 50,100 VND. Nếu có lệnh bán 1,000 cổ phiếu ở mức 50,100 VND phù hợp với lệnh của bạn, hai lệnh có thể được khớp. Sau khi khớp: Bạn mua được 1,000 cổ phiếu ABC, nhà đầu tư bán chuyển nhượng 1,000 cổ phiếu, giao dịch được ghi nhận trên hệ thống. Nếu không có lệnh bán phù hợp, lệnh của bạn có thể tiếp tục chờ hoặc được xử lý theo điều kiện hiệu lực của lệnh. Nguyên tắc ưu tiên giá và thời gian ảnh hưởng đến thứ tự thực hiện lệnh.</p>
+<h2 id="1-4-7-buoc-6-xac-nhan-giao-dich-trade-confirmation">1.4.7. Bước 6 – Xác nhận giao dịch (Trade Confirmation)</h2>
+<p>Sau khi lệnh được khớp, công ty chứng khoán gửi thông tin kết quả giao dịch đến nhà đầu tư. Nhà đầu tư thường có thể kiểm tra:</p>
+<ul>
+<li><p>Mã cổ phiếu.</p></li>
+<li><p>Giá khớp lệnh.</p></li>
+<li><p>Khối lượng khớp.</p></li>
+<li><p>Thời gian khớp.</p></li>
+<li><p>Giá trị giao dịch.</p></li>
+<li><p>Phí giao dịch dự kiến hoặc đã ghi nhận.</p></li>
+<li><p>Trạng thái lệnh.</p></li>
+</ul>
+<p>Có hai trường hợp cần phân biệt: Fully Matched – Khớp toàn bộ. Ví dụ: Bạn đặt mua 1,000 cổ phiếu và cả 1,000 cổ phiếu đều được khớp.</p>
+<p>Partially Matched – Khớp một phần. Ví dụ: Bạn đặt mua 1,000 cổ phiếu nhưng chỉ có 400 cổ phiếu được khớp. 600 cổ phiếu còn lại vẫn có thể chờ khớp nếu lệnh còn hiệu lực.</p>
+<h2 id="1-4-8-buoc-7-bu-tru-va-thanh-toan-clearing-and-settlement">1.4.8. Bước 7 – Bù trừ và thanh toán (Clearing and Settlement)</h2>
+<p>Sau khi giao dịch được khớp (matched), quá trình bù trừ và thanh toán (settled) được thực hiện theo quy định. Đối với giao dịch cổ phiếu thông thường:</p>
+<ul>
+<li><p>Bên mua có nghĩa vụ thanh toán tiền.</p></li>
+<li><p>Bên bán có nghĩa vụ giao chứng khoán.</p></li>
+<li><p>Hệ thống bù trừ xác định nghĩa vụ thanh toán.</p></li>
+<li><p>Tiền và chứng khoán được chuyển giao theo quy trình thanh toán.</p></li>
+</ul>
+<figure><img alt="" height="443" loading="lazy" src="../../assets/articles/1-4-quy-trinh-mot-giao-dich-co-phieu/hinh-03.png" width="1500"/></figure>
+<p>Tại Việt Nam, chu kỳ thanh toán thông thường đối với cổ phiếu là T+2 (Ngày giao dịch - Transaction Date +2) .</p>
+<p>Ví dụ: Bạn mua cổ phiếu vào thứ Hai và ngày đó là ngày làm việc bình thường.</p>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 27%"/>
+<col style="width: 72%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Ngày</strong></th>
+<th><strong>Ý nghĩa</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Thứ Hai – T L</td>
+<td>Lệnh mua được khớp</td>
+</tr>
+<tr class="even">
+<td>Thứ Ba – T+1 N</td>
+<td>Ngày làm việc tiếp theo</td>
+</tr>
+<tr class="odd">
+<td>Thứ Tư – T+2 N</td>
+<td>Ngày thanh toán theo chu kỳ thông thường</td>
+</tr>
+</tbody>
+</table></div>
+<p>Theo quy trình hiện hành, cổ phiếu mua được thanh toán vào ngày T+2 và nhà đầu tư thông thường có thể bán trong phiên chiều ngày thanh toán sau khi chứng khoán được ghi nhận khả dụng. Không nên mặc định rằng cổ phiếu vừa khớp mua đã có thể bán ngay lập tức trong mọi trường hợp.Tiền bán cũng được thanh toán theo chu kỳ áp dụng. Thời gian thực tế còn phụ thuộc lịch nghỉ và việc hoàn tất quy trình thanh toán.</p>
+<div class="bx bx-note"><div class="bx-title">🔭 Lộ trình sắp tới</div><p><strong>Sắp thay đổi:</strong> Cơ chế <strong>đối tác bù trừ trung tâm (CCP)</strong> cho thị trường cơ sở dự kiến triển khai từ <strong>quý I/2027</strong>. Giao dịch trong ngày (T+0) và bán chứng khoán chờ về đã có cơ sở pháp lý nhưng <strong>chưa triển khai</strong>; thời điểm do Ủy ban Chứng khoán Nhà nước quyết định. Hãy theo dõi thông báo của công ty chứng khoán.</p></div>
+<div class="bx bx-key"><div class="bx-title">🌱 Ghi nhớ nhanh</div><p>✔ Mua cổ phiếu là sở hữu một phần doanh nghiệp, với quyền nhận cổ tức, biểu quyết, chuyển nhượng.</p><p>✔ Thị trường sơ cấp: tiền vào doanh nghiệp; thị trường thứ cấp: tiền chuyển giữa các nhà đầu tư.</p><p>✔ Biên độ: HOSE ±7%, HNX ±10%, UPCoM ±15%. Từ 28/12/2026 cổ phiếu niêm yết tập trung tại HOSE.</p><p>✔ UBCKNN quản lý; HOSE/HNX tổ chức giao dịch; VSDC lưu ký – thanh toán; công ty chứng khoán là cửa ngõ của nhà đầu tư.</p><p>✔ Chu kỳ thanh toán cổ phiếu: T+2.</p></div>
+<div class="bx bx-source"><p>Nguồn tham khảo: Luật Chứng khoán 2019; Thông tư 120/2020/TT-BTC (sửa đổi); Thông tư 139/2025/TT-BTC; Quy chế niêm yết và giao dịch chứng khoán niêm yết (Quyết định 22/QĐ-HĐTV ngày 16/3/2026 của VNX); website UBCKNN, HOSE, HNX, VSDC; báo Đầu tư, CafeF, Thời báo Tài chính (truy cập 30/11/2026).</p></div><nav class="art-nav" aria-label="Bài khác"><a class="prev" href="../../getting-started/thi-truong-chung-khoan-viet-nam/1-3-cac-to-chuc-tham-gia-thi-truong.html"><small>← Bài trước</small><b>Các tổ chức tham gia thị trường chứng khoán</b></a></nav></article></div></section></main>
+<footer class="mx-footer"><div class="wrap">
+<div class="mx-foot-grid">
+<div><a class="mx-logo" href="../../index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="19" height="19" rx="4" fill="#DCEFE4"/><rect x="26" y="3" width="19" height="19" rx="9.5" fill="#B9D98C"/><rect x="3" y="26" width="19" height="19" rx="4" fill="#4E9B72"/><rect x="26" y="26" width="19" height="19" rx="4" fill="#DCEFE4"/></svg><span class="mx-logo-text"><b>MYRAX</b></span></a>
+<p class="mx-foot-about">Kiến thức, tài liệu học tập và công cụ thực hành về tài chính, đầu tư và quản lý tài chính cá nhân.</p></div>
+<div><h4>Khám phá</h4><ul><li><a href="../../approach.html">Cách tiếp cận</a></li><li><a href="../../resources.html">Kiến thức</a></li><li><a href="../../demo.html">Demo</a></li><li><a href="../../ebooks.html">Tài liệu</a></li><li><a href="../../tools.html">Excel/Sheets</a></li><li><a href="../../prompts.html">Prompt AI</a></li><li><a href="../../about.html">Về chúng tôi</a></li></ul></div>
+<div><h4>Kiến thức</h4><ul><li><a href="../../resources-getting-started.html">Thị trường chứng khoán Việt Nam</a></li><li><a href="../../resources-financial-statements.html">Báo cáo tài chính</a></li><li><a href="../../resources-valuation.html">Định giá đầu tư</a></li><li><a href="../../resources-gold.html">Vàng</a></li></ul></div>
+<div><h4>&nbsp;</h4><ul><li><a href="../../login.html">Đăng nhập</a></li></ul></div>
+</div>
+<div class="mx-foot-bottom"><span class="mx-disclaimer">Nội dung trên Myrax chỉ phục vụ mục đích học tập và nghiên cứu, không phải tư vấn đầu tư hay khuyến nghị mua, bán, nắm giữ bất kỳ tài sản nào.</span><span>© 2026 Myrax · myrax.on.vn</span></div>
+</div></footer>
+<script src="../../assets/search-index.js"></script><script src="../../assets/site.js"></script>
+</body></html>
