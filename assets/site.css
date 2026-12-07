@@ -320,7 +320,7 @@ a.fs-card:hover{border-color:var(--leaf);transform:translateY(-2px)}
 .mx-lang a.on{background:var(--forest);color:#fff}
 .mx-lang a:not(.on):hover{color:var(--forest);background:var(--mist)}
 @media(max-width:440px){.mx-logo-text{display:none}.mx-lang a{padding:5px 8px}}
-/* trang chính có bài con: danh sách bài con */
+/* trang chính có bài chi tiết: danh sách bài chi tiết */
 .sub-head{margin-top:36px}
 .article .sub-note{color:var(--muted);font-size:14px;margin:-4px 0 14px}
 .sub-list{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:10px}
