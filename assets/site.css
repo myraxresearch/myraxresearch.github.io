@@ -395,3 +395,15 @@ a.fs-card:hover{border-color:var(--leaf);transform:translateY(-2px)}
 a.fs-next{display:block;color:inherit;text-decoration:none;transition:border-color .15s}
 a.fs-next:hover{border-color:var(--green);border-style:solid}
 a.fs-next:hover h3{color:var(--green)}
+
+/* Video demo sản phẩm – trang chủ và trang Demo (09/12/2026) */
+.vd-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.vd-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.vd-card video{display:block;width:100%;aspect-ratio:16/9;background:var(--forest);border-bottom:1px solid var(--line)}
+.vd-body{display:flex;flex-direction:column;gap:8px;padding:18px 20px 20px}
+.vd-tag{align-self:flex-start;font-size:12px;font-weight:800;color:var(--green);background:var(--mint);border:1px solid #C5E2D1;border-radius:999px;padding:3px 10px}
+.vd-body h3{margin:0;font-size:18px;color:var(--forest);letter-spacing:-.02em}
+.vd-body p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
+.vd-grid+.pd-grid{margin-top:20px}
+.pg-section .sec-head .link{font-size:13px;font-weight:800;color:var(--green)}
+@media(max-width:760px){.vd-grid{grid-template-columns:1fr}}
